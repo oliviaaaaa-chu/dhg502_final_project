@@ -1,0 +1,46 @@
+Sources for the literary texts
+================================
+All nine text files are UTF-8 plain text transcribed from Chinese Wikisource.
+Source URLs and edition notes are kept here, not in the literary text files.
+
+西遊記.txt
+  Wikisource: https://zh.wikisource.org/wiki/西遊記
+
+封神演義.txt
+  Wikisource: https://zh.wikisource.org/wiki/封神演義
+
+綠野仙蹤.txt
+  Wikisource: https://zh.wikisource.org/wiki/綠野仙蹤
+
+女仙外史.txt
+  Wikisource: https://zh.wikisource.org/wiki/女仙外史
+
+三寶太監下西洋.txt
+  Wikisource edition used: 三寶太監西洋記
+  This edition is also known as 三寶太監西洋記通俗演義.
+  Wikisource: https://zh.wikisource.org/wiki/三寶太監西洋記
+
+三遂平妖傳.txt
+  Wikisource: https://zh.wikisource.org/wiki/三遂平妖傳
+
+後西遊記.txt
+  Wikisource: https://zh.wikisource.org/wiki/後西遊記
+
+四遊記.txt
+  Compiled from the four component works below; Wikisource has no single
+  四遊記 page. Its 西遊記 component is the same text as 西遊記.txt.
+  東遊記: https://zh.wikisource.org/wiki/東遊記
+  南遊記: https://zh.wikisource.org/wiki/南遊記
+  北遊記: https://zh.wikisource.org/wiki/北遊記
+  西遊記: https://zh.wikisource.org/wiki/西遊記
+
+聊齋志異.txt
+  Wikisource: https://zh.wikisource.org/wiki/聊齋志異
+  The editor-added 作者小傳 was omitted; 蒲松齡's 自志 is retained.
+
+Processing note
+---------------
+Export headers, source notes, added section labels, and Wikisource explanatory
+footnotes were removed from the literary text files. Chapter titles available
+only in Wikisource page-header metadata are omitted; headings within the text
+transcriptions are retained.
