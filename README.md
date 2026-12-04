@@ -22,3 +22,12 @@ Results are written to `outputs/demon_mentions.jsonl` (passage-level mentions)
 and `outputs/demons.json` (deduplicated list). Each result includes `novel`,
 `name`, `description`, and `gender` (`female`, `male`, or `unknown`). API usage
 may incur costs; use `--limit-passages` to keep test runs small.
+
+## Prepare texts for collocation analysis
+
+Create `texts_renamed/` copies with female and male demon names replaced by
+`demon_female` and `demon_male`. Entries with unknown gender are left unchanged.
+The pipeline output `outputs/demons.json` is used by default. The curated
+`demon_gender.csv` can be supplied instead:
+
+`python scripts/rename_demons.py --demons demon_gender.csv`
