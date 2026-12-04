@@ -1,1 +1,24 @@
 # dhg502_final_project_texting
+
+## Demon extraction pipeline
+
+The scripts split each novel in `texts/` into paragraphs (splitting oversized
+paragraphs into passages of at most 500 characters by default), send each passage to OpenRouter using the
+OpenAI Python client, display passage-level progress with `tqdm`, and
+deduplicate results by novel and name.
+
+1. Install dependencies: `python -m pip install -r requirements.txt`
+2. Set `OPENAI_API_KEY` in the ignored `.env` file or in the environment. The
+   key is read locally and is not stored in the scripts.
+3. Smoke test a few passages:
+   `python scripts/run_pipeline.py --novel 西遊記 --limit-passages 3`
+4. Process all novels:
+   `python scripts/run_pipeline.py`
+
+Set `--split` to change the passage size, for example
+`python scripts/run_pipeline.py --split 800`.
+
+Results are written to `outputs/demon_mentions.jsonl` (passage-level mentions)
+and `outputs/demons.json` (deduplicated list). Each result includes `novel`,
+`name`, `description`, and `gender` (`female`, `male`, or `unknown`). API usage
+may incur costs; use `--limit-passages` to keep test runs small.

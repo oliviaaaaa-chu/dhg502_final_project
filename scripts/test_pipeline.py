@@ -1,0 +1,85 @@
+import os
+import json
+from contextlib import redirect_stderr
+from io import StringIO
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from deduplicate_demons import deduplicate_mentions
+from extract_demons import _validate_response, extract_from_directory, split_into_passages
+
+
+class PassageTests(unittest.TestCase):
+    def test_splits_paragraphs_and_long_text(self) -> None:
+        passages = split_into_passages("甲乙。\n\n丙丁戊己", max_chars=3)
+        self.assertEqual(passages, ["甲乙。", "丙丁戊", "己"])
+
+    def test_requires_positive_passage_size(self) -> None:
+        with self.assertRaises(ValueError):
+            split_into_passages("text", max_chars=0)
+
+
+class ResponseTests(unittest.TestCase):
+    def test_accepts_empty_demon_list(self) -> None:
+        self.assertEqual(_validate_response('{"demons": []}'), [])
+
+    def test_rejects_unknown_gender_value(self) -> None:
+        response = json.dumps(
+            {"demons": [{"name": "狐妖", "description": "狐狸精", "gender": "maybe"}]}
+        )
+        with self.assertRaises(ValueError):
+            _validate_response(response)
+
+
+class ProgressTests(unittest.TestCase):
+    def test_reports_progress_with_custom_passage_size(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            input_dir = root / "texts"
+            input_dir.mkdir()
+            (input_dir / "novel.txt").write_text("abcdef\n\nghijkl", encoding="utf-8")
+            output_file = root / "mentions.jsonl"
+            progress = StringIO()
+            with (
+                patch("extract_demons.OpenAI"),
+                patch("extract_demons.extract_demons", return_value=[]) as extract,
+                patch.dict(os.environ, {"OPENAI_API_KEY": "test-key"}, clear=True),
+                redirect_stderr(progress),
+            ):
+                processed = extract_from_directory(
+                    input_dir,
+                    output_file,
+                    max_passage_chars=3,
+                )
+
+        self.assertEqual(processed, 4)
+        self.assertEqual(extract.call_count, 4)
+        self.assertIn("4/4", progress.getvalue())
+
+
+class DeduplicationTests(unittest.TestCase):
+    def test_deduplicates_per_novel_and_marks_conflicting_gender_unknown(self) -> None:
+        rows = [
+            {"novel": "西遊記", "name": "白骨精", "description": "白骨所化", "gender": "female"},
+            {"novel": "西遊記", "name": "白骨精", "description": "白骨修煉成精的妖怪", "gender": "female"},
+            {"novel": "另一書", "name": "白骨精", "description": "", "gender": "male"},
+            {"novel": "西遊記", "name": "白骨精", "description": "化為人形", "gender": "male"},
+        ]
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "mentions.jsonl"
+            source.write_text(
+                "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows),
+                encoding="utf-8",
+            )
+            demons = deduplicate_mentions(source)
+
+        self.assertEqual(len(demons), 2)
+        first = next(demon for demon in demons if demon["novel"] == "西遊記")
+        self.assertEqual(first["gender"], "unknown")
+        self.assertEqual(first["description"], "白骨修煉成精的妖怪")
+
+
+if __name__ == "__main__":
+    unittest.main()
