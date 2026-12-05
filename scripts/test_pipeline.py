@@ -1,5 +1,6 @@
-import os
+import csv
 import json
+import os
 from contextlib import redirect_stderr
 from io import StringIO
 import tempfile
@@ -57,6 +58,49 @@ class ProgressTests(unittest.TestCase):
         self.assertEqual(processed, 4)
         self.assertEqual(extract.call_count, 4)
         self.assertIn("4/4", progress.getvalue())
+
+
+class CsvOutputTests(unittest.TestCase):
+    def test_writes_requested_fields_for_each_demon(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            input_dir = root / "texts"
+            input_dir.mkdir()
+            (input_dir / "西遊記.txt").write_text("白骨精出現。", encoding="utf-8")
+            output_file = root / "demons.csv"
+            with (
+                patch("extract_demons.OpenAI"),
+                patch(
+                    "extract_demons.extract_demons",
+                    return_value=[
+                        {
+                            "name": "白骨精",
+                            "description": "白骨所化",
+                            "gender": "female",
+                        }
+                    ],
+                ),
+                patch.dict(os.environ, {"OPENAI_API_KEY": "test-key"}, clear=True),
+            ):
+                extract_from_directory(input_dir, output_file)
+
+            with output_file.open(encoding="utf-8-sig", newline="") as source:
+                reader = csv.DictReader(source)
+                self.assertEqual(
+                    reader.fieldnames,
+                    ["source_text", "entity", "name", "gender"],
+                )
+                self.assertEqual(
+                    list(reader),
+                    [
+                        {
+                            "source_text": "西遊記",
+                            "entity": "妖怪",
+                            "name": "白骨精",
+                            "gender": "female",
+                        }
+                    ],
+                )
 
 
 class DeduplicationTests(unittest.TestCase):

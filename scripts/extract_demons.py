@@ -1,4 +1,5 @@
 import argparse
+import csv
 import json
 import os
 import re
@@ -13,9 +14,10 @@ BASE_URL = "https://openrouter.ai/api/v1"
 MODEL = "qwen/qwen3.5-9b"
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_INPUT_DIR = PROJECT_ROOT / "texts"
-DEFAULT_OUTPUT = PROJECT_ROOT / "outputs" / "demon_mentions.jsonl"
+DEFAULT_OUTPUT = PROJECT_ROOT / "outputs" / "demons.csv"
 MAX_PASSAGE_CHARS = 500
 GENDERS = {"female", "male", "unknown"}
+CSV_FIELDS = ["source_text", "entity", "name", "gender"]
 
 
 def _split_long_paragraph(paragraph: str, max_chars: int) -> list[str]:
@@ -119,6 +121,10 @@ def extract_from_directory(
     novel_name: str | None = None,
     max_passage_chars: int = MAX_PASSAGE_CHARS,
 ) -> int:
+    is_csv = output_file.suffix.casefold() == ".csv"
+    if not is_csv and output_file.suffix.casefold() != ".jsonl":
+        raise ValueError("Output file must have a .csv or .jsonl extension")
+
     load_dotenv(PROJECT_ROOT / ".env")
     api_key = os.environ.get("OPENAI_API_KEY")
     if not api_key:
@@ -154,20 +160,41 @@ def extract_from_directory(
     client = OpenAI(api_key=api_key, base_url=BASE_URL, timeout=60, max_retries=2)
     output_file.parent.mkdir(parents=True, exist_ok=True)
     processed = 0
-    with output_file.open("w", encoding="utf-8") as output:
+    with output_file.open(
+        "w",
+        encoding="utf-8-sig" if is_csv else "utf-8",
+        newline="",
+    ) as output:
+        csv_writer = (
+            csv.DictWriter(output, fieldnames=CSV_FIELDS, lineterminator="\n")
+            if is_csv
+            else None
+        )
+        if csv_writer is not None:
+            csv_writer.writeheader()
         with tqdm(total=total_passages, desc="Extracting passages", unit="passage") as progress:
             for text_file in text_files:
                 text = text_file.read_text(encoding="utf-8-sig")
                 for passage in split_into_passages(text, max_chars=max_passage_chars):
                     demons = extract_demons(client, passage)
                     for demon in demons:
-                        output.write(
-                            json.dumps(
-                                {"novel": text_file.stem, **demon},
-                                ensure_ascii=False,
+                        if csv_writer is not None:
+                            csv_writer.writerow(
+                                {
+                                    "source_text": text_file.stem,
+                                    "entity": "妖怪",
+                                    "name": demon["name"],
+                                    "gender": demon["gender"],
+                                }
                             )
-                            + "\n"
-                        )
+                        else:
+                            output.write(
+                                json.dumps(
+                                    {"novel": text_file.stem, **demon},
+                                    ensure_ascii=False,
+                                )
+                                + "\n"
+                            )
                     processed += 1
                     progress.set_postfix(novel=text_file.stem, refresh=False)
                     progress.update(1)
@@ -205,7 +232,7 @@ def main() -> None:
         novel_name=args.novel,
         max_passage_chars=args.split,
     )
-    print(f"Processed {count} passages; mentions written to {args.output}")
+    print(f"Processed {count} passages; results written to {args.output}")
 
 
 if __name__ == "__main__":

@@ -10,9 +10,13 @@ deduplicate results by novel and name.
 1. Install dependencies: `python -m pip install -r requirements.txt`
 2. Set `OPENAI_API_KEY` in the ignored `.env` file or in the environment. The
    key is read locally and is not stored in the scripts.
-3. Smoke test a few passages:
+3. Extract mentions from every `.txt` file in `texts/` to a CSV:
+   `python scripts/extract_demons.py`
+   This writes `outputs/demons.csv` with `source_text` (filename without
+   `.txt`), `entity` (`妖怪`), `name`, and `gender` columns.
+4. Smoke test a few passages:
    `python scripts/run_pipeline.py --novel 西遊記 --limit-passages 3`
-4. Process all novels:
+5. Process all novels:
    `python scripts/run_pipeline.py`
 
 Set `--split` to change the passage size, for example
