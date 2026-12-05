@@ -33,6 +33,23 @@ class DemonNameTests(unittest.TestCase):
         self.assertNotIn("無名妖怪", mappings["西遊記"])
         self.assertEqual(mappings[None]["牛魔王"], "male")
 
+    def test_loads_pipeline_csv_and_skips_unknown_gender(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "demons.csv"
+            source.write_text(
+                "source_text,name,gender\n"
+                "西遊記,白骨精,female\n"
+                "西遊記,牛魔王,male\n"
+                "西遊記,無名妖怪,unknown\n",
+                encoding="utf-8",
+            )
+            mappings = load_name_mappings(source)
+
+        self.assertEqual(
+            mappings,
+            {"西遊記": {"白骨精": "female", "牛魔王": "male"}},
+        )
+
     def test_writes_renamed_copies_without_changing_originals(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

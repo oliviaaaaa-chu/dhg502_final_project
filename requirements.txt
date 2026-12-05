@@ -1,3 +1,7 @@
 openai>=1.0.0
 python-dotenv>=1.0.0
 tqdm>=4.66.0
+jiayan>=0.0.21
+qhchina>=0.2.7
+opencc>=1.4.2
+kenlm>=0.3.0; python_version < "3.14"

@@ -1,0 +1,7 @@
+prefix=/workspaces/dhg502_final_project_testing/.venv
+includedir=${prefix}/include
+
+Name: XwaylandProto
+Description: Xwayland extension headers
+Version: 1.0
+Cflags: -I${includedir}

@@ -1,0 +1,7 @@
+prefix=/workspaces/dhg502_final_project_testing/.venv
+includedir=${prefix}/include
+
+Name: RenderProto
+Description: Render extension headers
+Version: 0.11.1
+Cflags: -I${includedir}

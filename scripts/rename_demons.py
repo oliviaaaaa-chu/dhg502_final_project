@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_DEMONS_FILE = PROJECT_ROOT / "outputs" / "demons.json"
+DEFAULT_DEMONS_FILE = PROJECT_ROOT / "outputs" / "demons.csv"
 DEFAULT_INPUT_DIR = PROJECT_ROOT / "texts"
 DEFAULT_OUTPUT_DIR = PROJECT_ROOT / "texts_renamed"
 KNOWN_GENDERS = {"female", "male", "unknown"}
@@ -70,9 +70,9 @@ def load_name_mappings(demons_file: Path) -> dict[str | None, dict[str, str]]:
 
     with demons_file.open(encoding="utf-8-sig", newline="") as source:
         reader = csv.DictReader(source)
-        required_fields = {"entity", "gender"}
-        if not reader.fieldnames or not required_fields.issubset(reader.fieldnames):
-            raise ValueError(f"{demons_file} must include entity and gender columns")
+        fields = set(reader.fieldnames or [])
+        if "gender" not in fields or not fields.intersection({"name", "entity"}):
+            raise ValueError(f"{demons_file} must include name (or entity) and gender columns")
         for row_number, record in enumerate(reader, start=2):
             _register_name(mappings, record, row_number)
     return mappings

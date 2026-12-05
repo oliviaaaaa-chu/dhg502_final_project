@@ -1,0 +1,7 @@
+prefix=/workspaces/dhg502_final_project_testing/.venv
+includedir=${prefix}/include
+
+Name: DMXProto
+Description: DMX extension headers
+Version: 2.3.1
+Cflags: -I${includedir}

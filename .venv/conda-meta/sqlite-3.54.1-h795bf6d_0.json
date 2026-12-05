@@ -1,0 +1,102 @@
+{
+  "name": "sqlite",
+  "version": "3.54.1",
+  "build": "h795bf6d_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/linux-64",
+  "subdir": "linux-64",
+  "fn": "sqlite-3.54.1-h795bf6d_0.conda",
+  "md5": "aa961950902decd58ff93a44ad86b214",
+  "url": "https://repo.anaconda.com/pkgs/main/linux-64/sqlite-3.54.1-h795bf6d_0.conda",
+  "sha256": "4b77e46deb119fab3e2b8c829fc791b7467d56214afe674ff62e22c2a31bf39e",
+  "depends": [
+    "__glibc >=2.28,<3.0.a0",
+    "libgcc >=14",
+    "libzlib >=1.3.2,<2.0a0",
+    "ncurses >=6.6,<7.0a0",
+    "readline >=8.3,<9.0a0",
+    "zlib >=1.3.2,<2.0a0"
+  ],
+  "constrains": [],
+  "license": "blessing",
+  "timestamp": 1794393516000,
+  "size": 1330079,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/conda/pkgs/sqlite-3.54.1-h795bf6d_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/sqlite-3.54.1-h795bf6d_0",
+  "files": [
+    "bin/sqlite3",
+    "include/sqlite3.h",
+    "include/sqlite3ext.h",
+    "lib/libsqlite3.so",
+    "lib/libsqlite3.so.0",
+    "lib/libsqlite3.so.3.54.1",
+    "lib/pkgconfig/sqlite3.pc",
+    "share/man/man1/sqlite3.1"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/sqlite3",
+        "path_type": "hardlink",
+        "sha256": "a6591796d6af0eedba71c7c372d6e04f5040f8422718e754f07fe1eb5d557d1e",
+        "size_in_bytes": 2136464,
+        "sha256_in_prefix": "a6591796d6af0eedba71c7c372d6e04f5040f8422718e754f07fe1eb5d557d1e"
+      },
+      {
+        "_path": "include/sqlite3.h",
+        "path_type": "hardlink",
+        "sha256": "d6c84557261893439b341d2e6c35187ae3ea24fbfd843ad94616f72d89242b8c",
+        "size_in_bytes": 695729,
+        "sha256_in_prefix": "d6c84557261893439b341d2e6c35187ae3ea24fbfd843ad94616f72d89242b8c"
+      },
+      {
+        "_path": "include/sqlite3ext.h",
+        "path_type": "hardlink",
+        "sha256": "48963abfefb41ac329ef9d706acb5eadba952a99a748285c9ded6b5e0942721b",
+        "size_in_bytes": 39547,
+        "sha256_in_prefix": "48963abfefb41ac329ef9d706acb5eadba952a99a748285c9ded6b5e0942721b"
+      },
+      {
+        "_path": "lib/libsqlite3.so",
+        "path_type": "softlink",
+        "sha256": "8f80e8eb8bf557781e9beb46cf7fdac34d20ca4c7da51f068057b27d1652c11d",
+        "size_in_bytes": 1528208
+      },
+      {
+        "_path": "lib/libsqlite3.so.0",
+        "path_type": "softlink",
+        "sha256": "8f80e8eb8bf557781e9beb46cf7fdac34d20ca4c7da51f068057b27d1652c11d",
+        "size_in_bytes": 1528208
+      },
+      {
+        "_path": "lib/libsqlite3.so.3.54.1",
+        "path_type": "hardlink",
+        "sha256": "8f80e8eb8bf557781e9beb46cf7fdac34d20ca4c7da51f068057b27d1652c11d",
+        "size_in_bytes": 1528208,
+        "sha256_in_prefix": "8f80e8eb8bf557781e9beb46cf7fdac34d20ca4c7da51f068057b27d1652c11d"
+      },
+      {
+        "_path": "lib/pkgconfig/sqlite3.pc",
+        "prefix_placeholder": "/home/task_179439337278832/croot/sqlite_1794393442592/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "c269a9bfeea329fa9993211915b7201432db75277920a59a714d61264dce37e7",
+        "size_in_bytes": 531,
+        "sha256_in_prefix": "5f0c3cee65643a443621baa19dfc721859e21fb785a05e8aeef3c141ff0aac0f"
+      },
+      {
+        "_path": "share/man/man1/sqlite3.1",
+        "path_type": "hardlink",
+        "sha256": "1edbafb8886b64e5e72ca559d306f5ee63356cbf1059f72e908b66d1e231c46e",
+        "size_in_bytes": 5315,
+        "sha256_in_prefix": "1edbafb8886b64e5e72ca559d306f5ee63356cbf1059f72e908b66d1e231c46e"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/sqlite-3.54.1-h795bf6d_0",
+    "type": 1
+  }
+}

@@ -19,6 +19,7 @@ MAX_PASSAGE_CHARS = 500
 GENDERS = {"female", "male", "unknown"}
 DEMON_CATEGORIES = {"妖", "魔", "鬼", "怪"}
 CSV_FIELDS = [
+    "id",
     "source_text",
     "entity",
     "name",
@@ -28,6 +29,9 @@ CSV_FIELDS = [
     "magic",
     "ending",
     "gender",
+    "religious_affiliation",
+    "deity_patron",
+    "research_source",
 ]
 
 
@@ -110,8 +114,9 @@ def _validate_response(content: str) -> list[dict[str, str]]:
     return demons
 
 
-def _csv_row(source_text: str, demon: dict[str, str]) -> dict[str, str]:
+def _csv_row(source_text: str, demon: dict[str, str], id_number: int) -> dict[str, str]:
     return {
+        "id": str(id_number),
         "source_text": source_text,
         "entity": "妖怪",
         "name": demon["name"],
@@ -121,6 +126,9 @@ def _csv_row(source_text: str, demon: dict[str, str]) -> dict[str, str]:
         "magic": demon["magic"],
         "ending": demon["ending"],
         "gender": demon["gender"],
+        "religious_affiliation": demon.get("religious_affiliation", ""),
+        "deity_patron": demon.get("deity_patron", ""),
+        "research_source": demon.get("research_source", ""),
     }
 
 
@@ -129,8 +137,8 @@ def write_demons_csv(demons: list[dict[str, str]], output_file: Path) -> None:
     with output_file.open("w", encoding="utf-8-sig", newline="") as output:
         writer = csv.DictWriter(output, fieldnames=CSV_FIELDS, lineterminator="\n")
         writer.writeheader()
-        for demon in demons:
-            writer.writerow(_csv_row(demon["novel"], demon))
+        for id_number, demon in enumerate(demons, start=1):
+            writer.writerow(_csv_row(demon["novel"], demon, id_number))
 
 
 def extract_demons(client: OpenAI, passage: str) -> list[dict[str, str]]:
@@ -192,15 +200,30 @@ def extract_from_directory(
     append: bool = False,
 ) -> int:
     is_csv = output_file.suffix.casefold() == ".csv"
+    next_csv_id = 1
     if not is_csv and output_file.suffix.casefold() != ".jsonl":
         raise ValueError("Output file must have a .csv or .jsonl extension")
     if append and not output_file.is_file():
         raise FileNotFoundError(f"Cannot append: output file does not exist: {output_file}")
     if append and is_csv and output_file.stat().st_size:
         with output_file.open(encoding="utf-8-sig", newline="") as existing_output:
-            existing_header = next(csv.reader(existing_output), None)
-        if existing_header != CSV_FIELDS:
-            raise ValueError(f"Cannot append: {output_file} has an unexpected CSV header")
+            existing_reader = csv.DictReader(existing_output)
+            if existing_reader.fieldnames != CSV_FIELDS:
+                raise ValueError(f"Cannot append: {output_file} has an unexpected CSV header")
+            existing_ids = set()
+            for row in existing_reader:
+                try:
+                    id_number = int(row["id"])
+                except (TypeError, ValueError) as error:
+                    raise ValueError(
+                        f"Cannot append: {output_file} has an invalid ID"
+                    ) from error
+                if id_number < 1 or id_number in existing_ids:
+                    raise ValueError(
+                        f"Cannot append: {output_file} has invalid or duplicate IDs"
+                    )
+                existing_ids.add(id_number)
+            next_csv_id = max(existing_ids, default=0) + 1
 
     load_dotenv(PROJECT_ROOT / ".env")
     api_key = os.environ.get("OPENAI_API_KEY")
@@ -258,7 +281,8 @@ def extract_from_directory(
                     demons = extract_demons(client, passage)
                     for demon in demons:
                         if csv_writer is not None:
-                            csv_writer.writerow(_csv_row(text_file.stem, demon))
+                            csv_writer.writerow(_csv_row(text_file.stem, demon, next_csv_id))
+                            next_csv_id += 1
                         else:
                             output.write(
                                 json.dumps(

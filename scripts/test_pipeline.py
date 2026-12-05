@@ -121,6 +121,7 @@ class CsvOutputTests(unittest.TestCase):
                 reader = csv.DictReader(source)
                 self.assertEqual(reader.fieldnames, CSV_FIELDS)
                 row = next(reader)
+            self.assertEqual(row["id"], "1")
             self.assertEqual(row["category"], "妖")
             self.assertEqual(row["weapon"], "雙刀")
             self.assertEqual(row["magic"], "變化")
@@ -160,6 +161,7 @@ class CsvOutputTests(unittest.TestCase):
                     list(reader),
                     [
                         {
+                            "id": "1",
                             "source_text": "西遊記",
                             "entity": "妖怪",
                             "name": "白骨精",
@@ -169,6 +171,9 @@ class CsvOutputTests(unittest.TestCase):
                             "magic": "變化",
                             "ending": "被孫悟空擊殺",
                             "gender": "female",
+                            "religious_affiliation": "",
+                            "deity_patron": "",
+                            "research_source": "",
                         }
                     ],
                 )
@@ -186,6 +191,7 @@ class CsvOutputTests(unittest.TestCase):
                 writer.writeheader()
                 writer.writerow(
                     {
+                        "id": "1",
                         "source_text": "already_done",
                         "entity": "妖怪",
                         "name": "舊妖怪",
@@ -195,6 +201,9 @@ class CsvOutputTests(unittest.TestCase):
                         "magic": "",
                         "ending": "",
                         "gender": "unknown",
+                        "religious_affiliation": "",
+                        "deity_patron": "",
+                        "research_source": "",
                     }
                 )
             with (
@@ -226,6 +235,7 @@ class CsvOutputTests(unittest.TestCase):
             with output_file.open(encoding="utf-8-sig", newline="") as source:
                 rows = list(csv.DictReader(source))
             self.assertEqual([row["source_text"] for row in rows], ["already_done", "to_process"])
+            self.assertEqual([row["id"] for row in rows], ["1", "2"])
 
 
 class DeduplicationTests(unittest.TestCase):
