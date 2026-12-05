@@ -14,6 +14,10 @@ deduplicate results by novel and name.
    `python scripts/extract_demons.py`
    This writes `outputs/demons.csv` with `source_text` (filename without
    `.txt`), `entity` (`妖怪`), `name`, and `gender` columns.
+   To continue an existing CSV while skipping novels already processed, pass
+   `--append` and repeat `--exclude-novel` for each completed filename stem.
+   For example:
+   `python scripts/extract_demons.py --append --exclude-novel 三寶太監下西洋 --exclude-novel 三遂平妖傳 --exclude-novel 四遊記`
 4. Smoke test a few passages:
    `python scripts/run_pipeline.py --novel 西遊記 --limit-passages 3`
 5. Process all novels:

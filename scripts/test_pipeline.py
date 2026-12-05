@@ -102,6 +102,47 @@ class CsvOutputTests(unittest.TestCase):
                     ],
                 )
 
+    def test_appends_only_non_excluded_novels(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            input_dir = root / "texts"
+            input_dir.mkdir()
+            for novel in ("already_done", "to_process"):
+                (input_dir / f"{novel}.txt").write_text("怪物出現。", encoding="utf-8")
+            output_file = root / "demons.csv"
+            with output_file.open("w", encoding="utf-8-sig", newline="") as output:
+                writer = csv.DictWriter(output, fieldnames=["source_text", "entity", "name", "gender"])
+                writer.writeheader()
+                writer.writerow(
+                    {
+                        "source_text": "already_done",
+                        "entity": "妖怪",
+                        "name": "舊妖怪",
+                        "gender": "unknown",
+                    }
+                )
+            with (
+                patch("extract_demons.OpenAI"),
+                patch(
+                    "extract_demons.extract_demons",
+                    return_value=[
+                        {"name": "新妖怪", "description": "怪物", "gender": "unknown"}
+                    ],
+                ) as extract,
+                patch.dict(os.environ, {"OPENAI_API_KEY": "test-key"}, clear=True),
+            ):
+                extract_from_directory(
+                    input_dir,
+                    output_file,
+                    excluded_novels={"already_done"},
+                    append=True,
+                )
+
+            self.assertEqual(extract.call_count, 1)
+            with output_file.open(encoding="utf-8-sig", newline="") as source:
+                rows = list(csv.DictReader(source))
+            self.assertEqual([row["source_text"] for row in rows], ["already_done", "to_process"])
+
 
 class DeduplicationTests(unittest.TestCase):
     def test_deduplicates_per_novel_and_marks_conflicting_gender_unknown(self) -> None:

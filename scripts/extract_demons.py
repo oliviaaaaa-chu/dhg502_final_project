@@ -120,10 +120,19 @@ def extract_from_directory(
     max_passages: int | None = None,
     novel_name: str | None = None,
     max_passage_chars: int = MAX_PASSAGE_CHARS,
+    excluded_novels: set[str] | None = None,
+    append: bool = False,
 ) -> int:
     is_csv = output_file.suffix.casefold() == ".csv"
     if not is_csv and output_file.suffix.casefold() != ".jsonl":
         raise ValueError("Output file must have a .csv or .jsonl extension")
+    if append and not output_file.is_file():
+        raise FileNotFoundError(f"Cannot append: output file does not exist: {output_file}")
+    if append and is_csv and output_file.stat().st_size:
+        with output_file.open(encoding="utf-8-sig", newline="") as existing_output:
+            existing_header = next(csv.reader(existing_output), None)
+        if existing_header != CSV_FIELDS:
+            raise ValueError(f"Cannot append: {output_file} has an unexpected CSV header")
 
     load_dotenv(PROJECT_ROOT / ".env")
     api_key = os.environ.get("OPENAI_API_KEY")
@@ -137,8 +146,10 @@ def extract_from_directory(
         text_files = [path for path in text_files if path.stem == novel_name]
         if not text_files:
             raise FileNotFoundError(f"No novel named {novel_name!r} in {input_dir}")
+    if excluded_novels:
+        text_files = [path for path in text_files if path.stem not in excluded_novels]
     if not text_files:
-        raise FileNotFoundError(f"No novel .txt files found in {input_dir}")
+        raise FileNotFoundError(f"No eligible novel .txt files found in {input_dir}")
     if max_passages is not None and max_passages < 1:
         raise ValueError("max_passages must be greater than zero")
     if max_passage_chars < 1:
@@ -161,7 +172,7 @@ def extract_from_directory(
     output_file.parent.mkdir(parents=True, exist_ok=True)
     processed = 0
     with output_file.open(
-        "w",
+        "a" if append else "w",
         encoding="utf-8-sig" if is_csv else "utf-8",
         newline="",
     ) as output:
@@ -170,7 +181,7 @@ def extract_from_directory(
             if is_csv
             else None
         )
-        if csv_writer is not None:
+        if csv_writer is not None and (not append or output_file.stat().st_size == 0):
             csv_writer.writeheader()
         with tqdm(total=total_passages, desc="Extracting passages", unit="passage") as progress:
             for text_file in text_files:
@@ -213,6 +224,17 @@ def main() -> None:
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument("--novel", help="Process only the novel with this filename stem.")
     parser.add_argument(
+        "--exclude-novel",
+        action="append",
+        default=[],
+        help="Skip a novel filename stem; may be provided more than once.",
+    )
+    parser.add_argument(
+        "--append",
+        action="store_true",
+        help="Append to the existing output file instead of overwriting it.",
+    )
+    parser.add_argument(
         "--split",
         type=int,
         default=MAX_PASSAGE_CHARS,
@@ -231,6 +253,8 @@ def main() -> None:
         max_passages=args.limit_passages,
         novel_name=args.novel,
         max_passage_chars=args.split,
+        excluded_novels=set(args.exclude_novel),
+        append=args.append,
     )
     print(f"Processed {count} passages; results written to {args.output}")
 
