@@ -17,7 +17,18 @@ DEFAULT_INPUT_DIR = PROJECT_ROOT / "texts"
 DEFAULT_OUTPUT = PROJECT_ROOT / "outputs" / "demons.csv"
 MAX_PASSAGE_CHARS = 500
 GENDERS = {"female", "male", "unknown"}
-CSV_FIELDS = ["source_text", "entity", "name", "gender"]
+DEMON_CATEGORIES = {"妖", "魔", "鬼", "怪"}
+CSV_FIELDS = [
+    "source_text",
+    "entity",
+    "name",
+    "category",
+    "description",
+    "weapon",
+    "magic",
+    "ending",
+    "gender",
+]
 
 
 def _split_long_paragraph(paragraph: str, max_chars: int) -> list[str]:
@@ -63,12 +74,24 @@ def _validate_response(content: str) -> list[dict[str, str]]:
         if not isinstance(demon, dict):
             raise ValueError(f"Demon entry {index} must be an object")
         name = demon.get("name")
+        category = demon.get("category")
         description = demon.get("description")
+        weapon = demon.get("weapon")
+        magic = demon.get("magic")
+        ending = demon.get("ending")
         gender = demon.get("gender")
         if not isinstance(name, str) or not name.strip():
             raise ValueError(f"Demon entry {index} has no valid name")
+        if not isinstance(category, str) or category not in DEMON_CATEGORIES:
+            raise ValueError(
+                f'Demon entry {index} has invalid category; expected one of {sorted(DEMON_CATEGORIES)}'
+            )
         if not isinstance(description, str):
             raise ValueError(f'Demon entry {index} has no valid "description"')
+        if not all(isinstance(value, str) for value in (weapon, magic, ending)):
+            raise ValueError(
+                f'Demon entry {index} must have string "weapon", "magic", and "ending" fields'
+            )
         if not isinstance(gender, str) or gender not in GENDERS:
             raise ValueError(
                 f'Demon entry {index} has invalid gender; expected one of {sorted(GENDERS)}'
@@ -76,11 +99,38 @@ def _validate_response(content: str) -> list[dict[str, str]]:
         demons.append(
             {
                 "name": name.strip(),
+                "category": category,
                 "description": description.strip(),
+                "weapon": weapon.strip(),
+                "magic": magic.strip(),
+                "ending": ending.strip(),
                 "gender": gender,
             }
         )
     return demons
+
+
+def _csv_row(source_text: str, demon: dict[str, str]) -> dict[str, str]:
+    return {
+        "source_text": source_text,
+        "entity": "妖怪",
+        "name": demon["name"],
+        "category": demon["category"],
+        "description": demon["description"],
+        "weapon": demon["weapon"],
+        "magic": demon["magic"],
+        "ending": demon["ending"],
+        "gender": demon["gender"],
+    }
+
+
+def write_demons_csv(demons: list[dict[str, str]], output_file: Path) -> None:
+    output_file.parent.mkdir(parents=True, exist_ok=True)
+    with output_file.open("w", encoding="utf-8-sig", newline="") as output:
+        writer = csv.DictWriter(output, fieldnames=CSV_FIELDS, lineterminator="\n")
+        writer.writeheader()
+        for demon in demons:
+            writer.writerow(_csv_row(demon["novel"], demon))
 
 
 def extract_demons(client: OpenAI, passage: str) -> list[dict[str, str]]:
@@ -90,15 +140,33 @@ def extract_demons(client: OpenAI, passage: str) -> list[dict[str, str]]:
             {
                 "role": "system",
                 "content": (
-                    "請從以下古典小說段落中，找出明確出現的妖魔鬼怪、精怪、鬼魂或其他超自然怪物。"
-                    "不限性別；排除普通人類，以及沒有個別身分的泛稱群體。只使用原文中的稱呼，"
-                    "不可杜撰姓名或描述。請以簡潔中文描述其身分、外貌、能力或情節作用，"
-                    "且只根據段落中有根據的資訊。性別只能填 female、male 或 unknown；"
-                    "原文無法判斷時填 unknown。若原文明確提供本名、稱號或別名，請使用最具體"
-                    "且最能識別該角色的稱呼；不要把「妖魔」、「妖怪」、「骷髏」等泛稱當作姓名。"
+                    "你要從古典小說段落中辨識具個別身分、且明確屬於妖、魔、鬼、怪的超自然角色。"
+                    "只依原文證據，不要把普通人、英雄、反派、修道者、比喻、夢境或暫時變形自動當作妖魔鬼怪；"
+                    "若無法確認角色本身符合條件，就不要列出。"
+                    "分類定義：妖，是動植物或自然器物吸收天地精華、日月靈氣而修煉成精的存在，"
+                    "可化人形且不必然邪惡，如牛魔王、白骨精、蜘蛛精、狐妖、花精；"
+                    "魔，指以強大法力作惡、擾亂心智或阻礙修行，帶有明確邪惡執念或反叛秩序的力量，"
+                    "小說中可與妖混稱，如魔家四將、魔王；"
+                    "鬼，是人或其他有情眾生死後的魂魄，如冤魂、滯留人間或受陰間規則約束的亡魂；"
+                    "怪，是天地異變或自然反常所生、形態異常的生物或異物，且原文未明確交代其長期修煉成精，"
+                    "例如九頭蟲、無支祁或山林異物。依原文明示的本質分類；若重疊，選最有直接證據的一類。"
+                    "嚴格排除仙、神、佛、菩薩、仙人、天庭神職、地方神祇及正神護法；"
+                    "不得列出東海龍王、玉皇大帝、三清道祖、土地公、城隍爺、媽祖、如來佛祖、"
+                    "觀世音菩薩、菩提祖師、八仙、太乙真人、楊戩、哪吒等神仙佛菩薩角色，"
+                    "即使他們有法力、化形或參與戰鬥亦然。"
+                    "不限性別；排除沒有個別身分的泛稱群體。只使用原文中的稱呼，不可杜撰姓名或描述。"
+                    "請以簡潔中文描述其身分、外貌或情節作用。weapon 填原文明示使用的兵器；"
+                    "magic 填原文明示的法術、法力或特殊能力，沒有根據時填空字串。"
+                    "ending 只在段落明示其最終去向時填寫，例如死亡、存活歸隱、被收服、囚禁、逃脫或受封；"
+                    "沒有明示最終結局時填空字串，不要把暫時狀態或推測當作結局。"
+                    "性別只能填 female、male 或 unknown；原文無法判斷時填 unknown。"
+                    "若原文明確提供本名、稱號或別名，請使用最具體且最能識別該角色的稱呼；"
+                    "不要把「妖魔」、「妖怪」、「骷髏」等泛稱當作姓名。"
                     "請只回傳符合下列格式的 JSON："
-                    '{"demons":[{"name":"原文稱呼","description":"簡潔中文描述",'
-                    '"gender":"female|male|unknown"}]}。若段落中沒有符合條件的妖魔鬼怪，'
+                    '{"demons":[{"name":"原文稱呼","category":"妖|魔|鬼|怪",'
+                    '"description":"簡潔中文描述","weapon":"原文兵器或空字串",'
+                    '"magic":"原文法術或能力或空字串","ending":"明示的最終結局或空字串",'
+                    '"gender":"female|male|unknown"}]}。若段落中沒有符合條件的角色，'
                     '請回傳 {"demons":[]}。'
                 ),
             },
@@ -190,14 +258,7 @@ def extract_from_directory(
                     demons = extract_demons(client, passage)
                     for demon in demons:
                         if csv_writer is not None:
-                            csv_writer.writerow(
-                                {
-                                    "source_text": text_file.stem,
-                                    "entity": "妖怪",
-                                    "name": demon["name"],
-                                    "gender": demon["gender"],
-                                }
-                            )
+                            csv_writer.writerow(_csv_row(text_file.stem, demon))
                         else:
                             output.write(
                                 json.dumps(

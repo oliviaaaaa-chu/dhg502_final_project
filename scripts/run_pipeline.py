@@ -8,6 +8,7 @@ from extract_demons import (
     MAX_PASSAGE_CHARS,
     PROJECT_ROOT,
     extract_from_directory,
+    write_demons_csv,
 )
 
 
@@ -33,6 +34,7 @@ def main() -> None:
 
     raw_output = args.output_dir / "demon_mentions.jsonl"
     final_output = args.output_dir / "demons.json"
+    csv_output = args.output_dir / "demons.csv"
     count = extract_from_directory(
         args.input_dir,
         raw_output,
@@ -46,7 +48,11 @@ def main() -> None:
         json.dumps(demons, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    print(f"Processed {count} passages; wrote {len(demons)} unique demons to {final_output}")
+    write_demons_csv(demons, csv_output)
+    print(
+        f"Processed {count} passages; wrote {len(demons)} unique demons to "
+        f"{final_output} and {csv_output}"
+    )
 
 
 if __name__ == "__main__":
