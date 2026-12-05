@@ -1,0 +1,7072 @@
+[
+  {
+    "novel": "三寶太監下西洋",
+    "name": "三個頭六隻臂漢子",
+    "description": "四個身型高大、青臉獠牙、朱砂頭髮、口似血盆牙似削拐的異形漢子，齊聲喝阻內官進入佛堂禪堂。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "三頭四臂鬼",
+    "description": "羊角仙人部下，從右肋下斜刺刺來與天師交戰，形態異常。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "三桿火尖槍",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "丙丁大羅剎火母元君",
+    "description": "番陣上站立的矮小番將，面如鍋底、手似鐵鉗，全身紅口紅眼紅鼻紅耳紅髮，形似煙裡火。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "箭",
+    "magic": "噴煙火",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "九頭鳥",
+    "description": "異樣大鳥，約十丈之長，兩翅遮天，九個頭，一個身子，人的頭，鳥的身子，虎的毛，龍的爪，趁風勢抓走圓帽。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "五個鬼",
+    "description": "五個冤魂，因枉死而化作鬼魂，在陰間向判官索命，指控判官執法不公並搶奪其判筆。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "五花琉璃鬼",
+    "description": "城門口走出來的鬼，面貌為五花琉璃，與青臉獠牙鬼一同阻擋生人。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "五鬼",
+    "description": "五個鬼歷階而上，向閻羅王控告崔判官受私賣法、查理不清。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "兩個狐狸精",
+    "description": "修行千百多年的狐狸精，被張天師劈開後因情死不甘而告狀，與青龍、朱雀、玄武、白虎之神對質。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "劉氏",
+    "description": "王明十年前因病身亡的妻室，死後魂魄未散，現以婦人形象出現並與丈夫重逢。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "勾死鬼",
+    "description": "將劉氏從陽間勾召至陰曹地府的亡魂差役",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "千年老猴",
+    "description": "封姨山上千年老猴成精作怪，與李天王配為夫婦，專一在海口上使風作浪，駕霧騰雲，阻人去路，壞人船隻。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "使風作浪，駕霧騰雲",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "單頭鬼",
+    "description": "姜金定死後未散的怨魂，頭部被燒後仍站立於火中，口稱夜間來尋仇，顯現為無身之頭。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "地裡鬼",
+    "description": "被仙師叫來打探寶貝的亡魂，手持隱身毫，與王明撞頭後因遺失法寶而露出本相。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "隱身毫",
+    "magic": "隱身；隱身毫",
+    "ending": "存活歸隱"
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "夜叉",
+    "description": "牛頭夜叉，形容古怪，眼鼻崚嶒，口裡連聲喝道，誤認王明為有罪之鬼。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "大蟒",
+    "description": "身長百丈有餘，鱗甲斗般大，有喪門血口與發亮眼睛（項下掛夜明珠），在山中修煉成精的蟒蛇。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "大頭鬼",
+    "description": "花子模樣，搖頭擺尾，寡嘴大頭，從水中走出接符。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "大鵬金翅鳥",
+    "description": "身形巨大兇猛，一爪抓下將人皮肉骨頭尾巴皆毀於一旦，令海刀膽寒喪魂。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "天罡大王",
+    "description": "光頭光臉標緻些的天罡精，自稱天罡大王，與蛇船精、葫蘆精、鴨蛋精一同奔襲長老。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "天罡精",
+    "description": "由三個妖精召喚出的三十三個精怪，外貌為光頭光臉、白盈盈如傅粉郎君，能飛能跳能吼。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "飛槍、使棒、撒瓦、搬磚",
+    "magic": "神通廣大，變化無窮；呼風、喚雨、吸霧、吞雲、移山、倒岳、攪海、翻江",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "妖精",
+    "description": "能駕霧乘雲飛行的靈變之妖，被非幻長老猜測是去峨眉山討救兵，後與另一妖精合夥，其中一個被稱為藍頭藍面的鴨蛋精。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "駕霧、乘雲、飛；吐氣噴之",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "姜金定",
+    "description": "被張天師稱為「賤妖婢」的女性角色，使用家傳九口飛刀與真言密咒，試圖襲擊天師，最終被九龍神帕罩住收服。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "白旗；簪棒；九口飛刀；日月雙刀",
+    "magic": "懷袖取出白旗勒馬轉三轉以圍住敵人；入地、騰雲、變出紅羅；念動真言，宣動密咒",
+    "ending": "死亡"
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "小鬼",
+    "description": "天師見到的矮鬼，手持槍械，能飛身快速攻擊，連發多槍且無火星，令天師驚嘆無法治之。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "槍",
+    "magic": "飛身快速攻擊",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "屍致魚",
+    "description": "本國婦人死後魂魄，眼無瞳仁，夜間飛頭害人，專吃小娃娃穢物，五更歸身。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "飛頭",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "崔判官",
+    "description": "陰曹地府判官崔珏，負責登名對姓並執行勾魂放魂之事",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "摩伽羅",
+    "description": "長大後不事生業，專習戲術鬼魅詼諧，能施展仙術令畫中牛農應聲而起耕田種瓜，並使瓜果瞬間成熟。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "仙術、令畫物應聲而起、瞬間催熟瓜果",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "摩伽羅魚王",
+    "description": "身長百里、高十里的巨大魚類精怪，口與身子一般大，牙齒如白山羅列，眼如兩個日光，能將舟船連人一口吞下，是海上危害航行的異類。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "張口吞船、海水奔入其口",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "施秀才",
+    "description": "小二在路途中及家中後堂、門外所見之施秀才，實為鬼魂，非真實人物。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "柴頭鬼",
+    "description": "一干因被燒死而化為魂魄的番兵，形態模糊，像有頭手腳卻看不見，哭訴自己無辜被南朝五營大都督設毒計燒死，要求唐狀元填命。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "毒龍",
+    "description": "天師元神出巡途中遇見的阻礙，使行程稽遲",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "毛頭毛臉的老妖精",
+    "description": "被九環錫杖擊中後化為石岩，後被長老追擊至各峰洞，形態為毛頭毛臉的老者。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "毛頭鬼",
+    "description": "天師劍頭跳出的青、紅、白、黑四色毛頭鬼，能將青龍、朱雀、白虎、玄武四神扯為兩半，後被天師以七星劍砍死。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "水母",
+    "description": "青萎萎的神頭鬼臉，約十丈多高，原為水裡大蟲，專一興妖作怪，被大聖收服後困於深潭，現受祖師號令興風作浪。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "興妖作怪、漲起九江八河五湖四海之水、白浪滔天、紅潮浸日",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "沒頭沒腦的鬼",
+    "description": "五六百個跟隨百將軍、百夫人的軍馬，活活死在南人之手，因有屈難伸而聚集在地府索命。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "混世魔王",
+    "description": "與九天玄女大戰七日七夜不分勝負，能千變萬化，被烘籃罩住。",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "",
+    "magic": "千變萬化",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "火母",
+    "description": "與國師對戰的妖物，被九天玄女罩困後遭國師以唾沫降雨降服，最終被扣在缽盂之下求饒。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "降魔劍",
+    "magic": "口噴火光；口中噴出火光；三昧真火；火箭、火槍、火蛇、火鴉四件寶貝",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "火母神君",
+    "description": "被九天玄女收服後偷走烘籃並修煉成精，能操控烘籃變化大小遮天蔽日，最終被張天師追趕。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "念動真言、宣動密語、操控烘籃大小變化",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "無底洞",
+    "description": "因偷吃酒棗醉後發癢，在金水河洗澡時從胳肢窩和肩窩撐出多隻手與頭，變成三頭四臂且身長三丈的異物，自稱是挑水掃地灌松樹的弟子。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "狐狸精",
+    "description": "從山上跑出，身長三丈八尺，毛手毛腳，凹嘴凹鼻，見法師後雙膝跪地。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "獨角獸",
+    "description": "原為須彌山上一隻形似羊、高十丈、長三丈、額生一角如托天叉的異獸，專吃虎豹獅象等，後被治世老母收服並化為人形，跟隨祖師修行，角仍在但氣力不如當初，被稱為獨角金精獸。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "",
+    "magic": "能化人形、有強大氣力、可掀翻缽盂（雖被反擊），",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "王神姑",
+    "description": "使用邪妖鬼術化現為女將，被張狼牙識破後，其餘四個化為紙剪人兒，唯獨她本體騎馬逃脫，最終被張狼牙用狼牙釘釘死於馬下。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "烏錐馬；狼牙釘；日月雙刀",
+    "magic": "念動真言，宣動密語，頭上黑氣化作大風飛沙走石拔木卷茅；邪妖鬼術；騰雲、分身（一口熱氣變紅雲，隨後掉下多個分身）",
+    "ending": "死亡"
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "白鱔",
+    "description": "水族大精，威風凜凜，怪氣騰騰，昂然在於寶船頭下不肯退去，並通過搖頭點頭與天師溝通。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "白鱔精",
+    "description": "被天師道敕封為紅江口白鱔大王，搖頭擺尾離去。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "矮鬼",
+    "description": "被天師稱為「矮鬼」，被視為輪流作祟的對象，應為死後魂魄。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "碧水神魚",
+    "description": "原為曲鱔出身，在碧油潭修煉千百年，頭生雙角、項生一路鱗、手持鰭槍，能化人形問訊，自稱碧水神魚。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "鰭槍",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "碧水魚",
+    "description": "水底走出的三丈八尺長、紅鱗紅甲、大頭大尾的魚類精怪，能化人形並聽從法師命令。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "駕霧騰雲",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "紅蓮宮主",
+    "description": "紅蓮宮主，被元帥稱為「無端潑婦」，能發萬道金光、千條紫氣，以山崩地塌之勢擊殺黃游擊、王應襲，後與張天師交戰。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "刀",
+    "magic": "呼喚菩薩顯現金光紫霧、泰山壓頂；萬道金光、千條紫氣、劍頭噴火、飛符",
+    "ending": "逃脫"
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "羊角仙人",
+    "description": "領兵討戰的草仙，能施展分身法，與天師大戰並造成荒草坡混戰。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "寶劍",
+    "magic": "分身法",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "羊角道德真君徒弟",
+    "description": "原為身不滿三尺、髮跡齊眉、手執長槍的小道童，被沙彥章鞭打後長出三個頭、四個臂，身長三丈，頭髮如硃砂，臉子如青靛，因天地異變或自然反常所生，未明確交代長期修煉成精。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "長槍",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "老猴精",
+    "description": "毛頭毛臉、摳眼凸腰的老猴，能駕霧騰雲，自稱是為送李天王夜明珠而阻路，被天師請下天將拿住。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "駕霧騰雲",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "老白龍",
+    "description": "原為黃帝荊山鑄鼎時騎其上天的龍，因貪毒被九天玄女送與羅墮閣尊者養在缽盂中千百年，後走下世來，曾吃張果老驢、傷周穆王八駿，後藏於橘兒、葛陂，現於白龍江大肆貪毒吃人。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "草鞋夾精怪",
+    "description": "原為秦始皇時章亥所遺草鞋，年深日久吸天地戾氣、受日月餘光修煉成精，專在草鞋夾化作鹽船，打翻鹽船、劫掠財寶血肉。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "變化無窮，能變成鹽船",
+    "ending": "死在小神手裡"
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "葫蘆大王",
+    "description": "毛頭毛臉的葫蘆精，自稱葫蘆大王，與蛇船精、鴨蛋精及天罡精一同奔襲長老。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "葫蘆精",
+    "description": "三個妖精之一，外貌特徵為毛頭毛臉。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "呼風、喚雨、吸霧、吞雲、移山、倒岳、攪海、翻江、飛槍、使棒、撒瓦、搬磚、攫煙、弄火",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "藍面鬼",
+    "description": "被擊殺後長出三頭四臂、身長三丈、頭髮如硃砂、臉靛藍的鬼怪，被金天雷與黃棟良聯手擊退並最終被飛刀殺死。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "降魔杵",
+    "magic": "因謊言而顯現並攻擊",
+    "ending": "死亡"
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "蛇船大王",
+    "description": "貓頭豬嘴，露齒呲牙的猛漢，能隨心意變化身高至幾十丈、寬度至十丈，與碧峰長老賭賽。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "變化身形（變高、變寬）",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "蛇船精",
+    "description": "三個妖精之一，外貌特徵為蛇身船形，頭部如貓頭鷹，嘴部如豬。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "呼風、喚雨、吸霧、吞雲、移山、倒岳、攪海、翻江、飛槍、使棒、撒瓦、搬磚、攫煙、弄火",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "蝦精",
+    "description": "在紅江口張大爪與鯊魚量人鬥的蝦類成精者",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "西海蛟",
+    "description": "番陣上閃出的番將，身高一丈，頭大如斗，金睛紅髮，相貌猙獰，自稱西洋金眼國親王駕下總兵官，手持方天梁與陳都督對峙。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "方天梁",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "貓頭豬嘴的猛漢",
+    "description": "被老妖精牽引，與老妖精一同被九環錫杖擊中後化為石岩，後被長老追擊至各峰洞，形態為貓頭豬嘴的猛漢。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "這兩個狐狸",
+    "description": "被判官指責一邊修行一邊魘污迷人的狐狸精，因狐假虎威罪孽重大而被送往陰山永世不得翻身。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "送他到陰山之下，永世不許轉身"
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "金絲犬",
+    "description": "金角大仙所騎之犬，張開狗牙露出四隻狗爪，形勢古怪如虎竄狼奔，被劈掉尾巴毛後飛上半天雲。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "金絲鯉魚",
+    "description": "因動遊賞之心跑出崖去，化形為女子並使分身法變出丫環與燈籠，在東京城內恣意遊玩。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "變成個女子、使個分身法、吐出一顆小珠兒變成一籠燈火；搖身一變、化人形、吐黑氣",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "金角大仙",
+    "description": "原形為野牛，修煉成精，自稱金角大仙，混入玄門，頭生金晃晃長角，被國師以無根水噴變出牛頭原形。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "三股托天叉",
+    "magic": "噴法水；修煉成精、化人形",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "金頭鬼王",
+    "description": "酆都鬼國城門前擁出的大鬼，身高丈多，頭生黃角，手持拳頭，自稱金頭鬼王，嚇阻來犯者。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "拳頭",
+    "magic": "",
+    "ending": "被五個將軍打翻"
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "銀角大仙",
+    "description": "與鹿皮大仙同為妖魔，試圖以變化法術（火鴉、火鼠、火蛇、火龜）及如意鉤降伏張道士與金和尚，因計謀不靈而憤恨欲行破釜沉船之計。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "如意鉤",
+    "magic": "千變萬化，將兵器變作一百口飛刀插在自己身上後抖落，再變回兵器；變（將如意鉤變為一百口飛刀）；變出磨盤、變出峭壁高山；變化法術（變做火鴉、火鼠、火蛇、火龜）；如意鉤變磨盤；見樣變樣；化形（變為人形）、變羊（化為雪白肥羊）",
+    "ending": "被碎屍剮皮並火葬"
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "銀頭鬼王",
+    "description": "身高一丈，頭上長有雙角，頭面白淨，被唐狀元等人稱為野鬼，自稱銀頭鬼王，率領一群小鬼把守禁城。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "閻羅王",
+    "description": "陰曹地府的主宰，負責審判亡魂",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "青臉獠牙的鬼",
+    "description": "從天師劍頭上跳出，具青臉獠牙特徵的亡魂或邪祟。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "青臉獠牙鬼",
+    "description": "城門口走出來的鬼，面貌為青臉獠牙，阻擋生人進入城中。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "鬼",
+    "description": "青臉獠牙，藍頭血髮，自酆都上國墜落，盤問唐狀元身份並指引其回頭之路。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "鰍王",
+    "description": "中國泥鰍積久成精，身長三五里，高五七丈，背有髻槍骨，顏色血點鮮紅，化形為長舌頭搭著舟船如釘耙之狀，專一沉船為害。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "舌頭",
+    "magic": "積久成精，化形為長舌頭搭著舟船如釘耙之狀；勾搭沉船",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "鴨蛋大王",
+    "description": "藍頭藍面的鴨蛋精，自稱鴨蛋大王，與蛇船精、葫蘆精及天罡精一同奔襲長老。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "鴨蛋精",
+    "description": "藍頭藍面的妖精，被雲谷長老稱為鴨蛋精，與另一妖精合夥被碧峰長老追趕。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "呼風、喚雨、吸霧、吞雲、移山、倒岳、攪海、翻江、飛槍、使棒、撒瓦、搬磚、攫煙、弄火",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "鹿皮大仙",
+    "description": "銀角大仙的同伴，與銀角大仙一同策劃對付張道士與金和尚，並勸說銀角大仙施展計謀。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "黃鳳仙",
+    "description": "罵鹿皮大仙為番國妖人，手持一口兩面刀，一人當兩面與三員大將交戰，殺成走馬燈狀。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "夜夜雙；劈頭抓；一口兩面刀",
+    "magic": "變出峭壁高山",
+    "ending": ""
+  },
+  {
+    "novel": "三寶太監下西洋",
+    "name": "黑龍",
+    "description": "漢子護送佛爺爺後現出本相，呈崢嶸頭角、鱗中崚嶒之狀，由一朵紅雲托著沖天而起。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "現出本相、一朵紅雲托著",
+    "ending": ""
+  },
+  {
+    "novel": "三遂平妖傳",
+    "name": "妖僧",
+    "description": "身穿黃袍、頭戴青巾的和尚，能令凳子飛至十丈高幡竿頂端，並能瞬間隱形躲入人叢，被眾人認定為作怪害人的妖人。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "令凳子望空而起、瞬間隱形",
+    "ending": ""
+  },
+  {
+    "novel": "三遂平妖傳",
+    "name": "朱紅頭髮，碧綠眼睛，青臉獠牙的",
+    "description": "睡在對面牀上，被喚醒後顯現出青臉獠牙、朱紅頭髮、碧綠眼睛的恐怖相貌，令男子驚呼有鬼而倒地。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "人妖",
+    "description": "田乖手下十二員小將之一。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "任無別",
+    "description": "黑虎山二妖之一，姓任名無別，使用月斧在凡間害生靈，常將人捉入洞中作肉包而食。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "月斧",
+    "magic": "變化無窮",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "副應",
+    "description": "把守去路的妖，被菩提祖師收服後封為糾察副元帥。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "照魔鏡",
+    "magic": "拋起照魔鏡令人頭目昏花",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "劉后",
+    "description": "天火山中修煉成精的妖怪，手執飛鞭，腳踏火車，每年強迫百姓獻祭童男童女，後被馬元帥擊倒並收服。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "飛鞭",
+    "magic": "腳踏火車",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "千里眼",
+    "description": "被華光稱為妖怪，與順風耳一同被黏在槍柄上，後歸降華光並成為其部屬。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "千里眼、變作大山",
+    "ending": "存活歸隱"
+  },
+  {
+    "novel": "四遊記",
+    "name": "吉芝陀聖母",
+    "description": "原為被鎮壓於梭婆鏡中的精怪，後脫困化身撲燈蛾及范氏太婆模樣，誘騙並吞食蕭家莊居民。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "搖身一變、變化本相；變作火燈蛾、化形",
+    "ending": "被龍瑞王變作僧人捉去"
+  },
+  {
+    "novel": "四遊記",
+    "name": "吞世界鬼",
+    "description": "哪吒部下，自稱本官，擁有吞盡世界的能力，曾詐敗將華光吞入肚中。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "吞盡世界",
+    "ending": "逃脫"
+  },
+  {
+    "novel": "四遊記",
+    "name": "土妖",
+    "description": "田乖手下十二員小將之一。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "女妖",
+    "description": "龜怪與蛇怪的小女妖，被吩咐伏侍被捉來的女子。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "寧世誇",
+    "description": "黑虎山二妖之一，姓寧名世誇，與任無別一同使用月斧害生靈，常將人捉入洞中作肉包而食。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "月斧",
+    "magic": "變化無窮",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "小妖",
+    "description": "田華大王手下巡哨之妖，攔路向祖師等人討金銀買路。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "山妖",
+    "description": "田乖手下十二員小將之一。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "巖妖",
+    "description": "田乖手下十二員小將之一。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "康席",
+    "description": "黑松林仁聖巖中的妖怪，頭戴二郎盔，有三綹鬚，興妖作怪，變作強寇攔路索討金寶肉食。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "瓜鐘槌",
+    "magic": "念動咒語，飛出銅鐘蓋倒人",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "張健",
+    "description": "山東寧海縣出之妖怪，無形體，專在夢中誘人，以種痳痘瘟病害民家幼童為業。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "",
+    "magic": "招人之夢、種害痘害痳",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "星妖",
+    "description": "田乖手下十二員小將之一。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "月孛星",
+    "description": "大聖之女，生得目大腰寬、口闊手粗、腳長頭歪，腳聲似打雷，能化人形並具特殊能力。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "骷髏頭",
+    "magic": "叫名拷人（被叫名者三日內自死）",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "木妖",
+    "description": "田乖手下十二員小將之一。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "李便",
+    "description": "趙公明手下，變出本相為虎尾播鞭，後被蛇精纏住，最終脫離蛇身逃走。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "虎尾播鞭",
+    "magic": "變出本相",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "李寨龍",
+    "description": "姓李名寨龍，作起妖法把住去路，後被收服並封為先鋒李元帥。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "銅錘",
+    "magic": "妖法",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "梢子",
+    "description": "黑氣中藏匿的七人之一，手持竹篙撐船，實為祖師變作之客人所化，後被祖師顯神通殺敗。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "竹篙",
+    "magic": "搖身一變",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "椿精",
+    "description": "被呂洞賓教導兵書後，化金光前往北蕃幽州揭榜招募英雄以敵中國的小妖。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化道金光；椿岩作動妖法，一陣飛沙走石，日月無光",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "楊彪",
+    "description": "於陳沙地作怪，開地坑誘捕並食人，後被收服封為地祗元帥。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "武土",
+    "magic": "開無數地坑",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "水怪",
+    "description": "田乖手下十二員小將之一。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "水火洞二妖",
+    "description": "盤踞武當山水火洞，擄走太守與推官之女，被真武大將軍降伏",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "槍",
+    "magic": "龜屬水怕火、蛇屬火不怕水",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "水螺精",
+    "description": "揚子江中作亂，與眾精興波作浪，遍害客商。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "水難城大王謝仕榮",
+    "description": "火焰山中妖王，頭戴道冠，手持火輪刀，能吐真火，後被祖師以坎中真水降服並收為天君。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "火輪刀",
+    "magic": "吐出真火",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "沙妖",
+    "description": "田乖手下十二員小將之一。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "泥妖",
+    "description": "田乖手下十二員小將之一。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "火妖",
+    "description": "田乖手下十二員小將之一。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "火漂將",
+    "description": "因廟宇被拆而心生怨恨，自稱火漂將，利用怪風將公主擄至洞中強行成親，並威脅要吃掉不從的公主。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "",
+    "magic": "怪風",
+    "ending": "被華光收伏"
+  },
+  {
+    "novel": "四遊記",
+    "name": "烏龍大王",
+    "description": "頭似大桶，口若血盆，齒如釘耙，化人形欲食華光，後被收服看守香火。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "降魔槍",
+    "magic": "火丹",
+    "ending": "被華光收伏"
+  },
+  {
+    "novel": "四遊記",
+    "name": "牛精",
+    "description": "化為人形穿著冠服臨朝，囚禁皇后並淫辱諸嬪的牛精靈怪",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "獨火大王",
+    "description": "靈鳥山後洞洞王，自稱因與如來借住靈山時文書戲弄（十字變千字）而積怨，欲聽講經後若遭怠慢便放身中火燒靈山。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "放出身中之火；放出五斗火",
+    "ending": "死亡"
+  },
+  {
+    "novel": "四遊記",
+    "name": "獨火鬼",
+    "description": "能放出五斗火燒人的鬼怪，因爭奪齋筵座位與孔雀童子衝突，欲放火燒靈山，後被五百條逆龍湧起露霧罩住靈山而無法發火，最終被妙吉祥勸離。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "放出五斗火、放火燒靈山",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "王惡",
+    "description": "都管廟廟神，因百姓未供祭而施法行瘟害民，後被薩真人燒廟，逃去後叫小妖行瘟並托夢逼百姓造廟，夜間化形迷姦孫千金。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "金鞭",
+    "magic": "行瘟害民、托夢、化形；千千萬萬金鞭墮下；化身",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "田乖",
+    "description": "原是江真人名下用的一管筆成精，取姓田名乖，能化人形，手下帶有一十二員小將，管理一法之寶紙簿，可將人吸入簿中食之。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "展開紙簿將人吸入其中",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "田華大王",
+    "description": "落魄山三了洞大王，常令小妖攔路索金銀，無錢者遭雷打死取心肝泡酒，後被祖師收服並封為新興王。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "槍",
+    "magic": "作法召神雷",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "白蛇",
+    "description": "化現為落石大仙之妻百嬌，在廟中調戲長者之女，後被華光識破原形並收伏。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "變作人形（落石大仙之妻百嬌）",
+    "ending": "被收伏"
+  },
+  {
+    "novel": "四遊記",
+    "name": "白面長槍",
+    "description": "聚虎山二妖之一，姓王名鐵，能化虎，常拖人上山食用。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "白面長槍",
+    "magic": "常變虎",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "石妖",
+    "description": "田乖手下十二員小將之一。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "石成",
+    "description": "靈彌山清幽洞洞主，頭戴二郎盔，白面唇紅，能驅動十二生肖助戰。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "雷鞭",
+    "magic": "驅動子丑寅卯辰巳午未申酉戌亥生肖助戰",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "竹竿精",
+    "description": "本山小兒，修煉成精後能化女子形貌，因丈夫逼改嫁而逃至祖師處求救，後被祖師以寶劍劈開，顯現本相為一大竹竿。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "變成一女子",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "篾纜精",
+    "description": "揚子江中作亂，與眾精興波作浪，遍害客商。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "肚成龜怪",
+    "description": "淨洛國王太子玄元肚腸受靈氣修煉而成的龜形怪物，在山中作亂。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "腸成蛇怪",
+    "description": "淨洛國王太子玄元腸子受靈氣修煉而成的蛇形怪物，與龜怪一同在山中作亂。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "華光",
+    "description": "號稱花酒馬靈官，乃火之精、火之靈、火之陰，原為如來面前燈花堆積所化，後修煉成精，能變作三頭六臂，手持長槍與風火二輪，與祖師大戰。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "長槍、風火二輪、三角金磚、火丹",
+    "magic": "變作三頭六臂、火性神通、被北方壬癸水克制",
+    "ending": "被上帝捉住"
+  },
+  {
+    "novel": "四遊記",
+    "name": "萬年椿精",
+    "description": "碧羅山下修煉成精的萬年椿樹，能隱見變化，受呂洞賓派遣前往凡間協助蕭后進兵。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "隱見變化、妖法",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "蛇妖",
+    "description": "與龜妖合謀，變作竹篙，趁渡船行至半江時將其沉沒以食人，作為安身之計。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "變化法術（變作竹篙）；變作渡篙",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "蛇怪",
+    "description": "與龜怪合夥捉拿女子，欲強迫成親，因女子不從而欲食之。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "蛇精",
+    "description": "能化人形為孩子，後變出本相，鑽入張健腹中作祟，最終被收服並爬出。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "變出真相（蛇身）；變作孩子、變出本相、入腹爬動；化人形、跳下攻擊；變作仙丹；搖身一變、變作仙丹、腹中應聲爬出",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "蛟精",
+    "description": "出沒淮水，能興風作雨、沉沒舟船，亦可化為人形淫亂女子，致人病死的精怪。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化為人形、興風作雨、鼓浪覆船",
+    "ending": "死於水面"
+  },
+  {
+    "novel": "四遊記",
+    "name": "蝸精",
+    "description": "揚子江中作亂，與眾精興波作浪，遍害客商。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "蟮精",
+    "description": "變作滿身披孝、哭哭啼啼的女子，向祖師乞求為其病兒念經超度。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "變一女子",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "趙公明",
+    "description": "上界煞神，披掛出陣與祖師大戰，罵祖師下凡作亂，後因不敢抵敵駕祥雲逃走。",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "鐵鞭",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "金妖",
+    "description": "田乖手下十二員小將之一。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "金烈將軍",
+    "description": "關羽沙刀成精，號為金烈將軍，能變人形，身長腳小，遍體金光，居天台山，專拿路人砍食。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "沙刀",
+    "magic": "變為人形、滿陣飛刀四起",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "金睛獨眼鬼",
+    "description": "曾與華光之母同囚於驅邪院，後被天王救脫，自稱有百眼但僅用其一，協助華光變身並入酆都救母。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "百眼並住九十九個，只用一個眼",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "鐵頭將軍",
+    "description": "頭戴鐵冠、身穿褊衣、項掛佛珠的和尚形妖，自稱天中之人卻下凡害民，被祖師與太子收服後封為猛烈鐵元帥。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "鐵缽",
+    "magic": "真氣",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "離婁二鬼",
+    "description": "吃人之鬼，被華光收伏。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": "被華光收伏"
+  },
+  {
+    "novel": "四遊記",
+    "name": "雨田",
+    "description": "龍身鬼頭之妖，居紫華山黃沙洞，常作亂擾害生靈，能施展妖雲捲人入帳。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "遮天帳",
+    "magic": "妖雲、捲人入帳",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "霹靂鬼大仙",
+    "description": "哪吒部下，自稱小將，能驅使五方蠻雷攻擊敵人，曾詐敗誘敵並成功擊退華光化身。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "驅得五方蠻雷打人",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "青牛",
+    "description": "青牛見宮中快樂而欲居住，顯神通入宮掖，將國王攝出並化形為國王模樣淫亂後宮。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "顯神通、化形；噴一口法水，化成火輪火鴉",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "順風耳",
+    "description": "被華光稱為妖怪，與千里眼一同被黏在槍柄上，後歸降華光並成為其部屬。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "順風耳、變作大山",
+    "ending": "存活歸隱"
+  },
+  {
+    "novel": "四遊記",
+    "name": "馬精",
+    "description": "揚子江中作亂，與眾精興波作浪，遍害客商。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "高銅",
+    "description": "聚虎山二妖之一，姓高名銅，能化虎，常拖人上山食用。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "雙五斧",
+    "magic": "常變虎",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "魔軍",
+    "description": "酆都王麾下魔軍，自願假扮醫者前往揭榜，企圖在藥中下毒害死吉芝陀聖母。",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "黑虎神",
+    "description": "趙公明部將，變作少年女子下界，假裝悲哭誘人，後被祖師識破本相為黑斑大虎。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "鞭",
+    "magic": "變作少年女子",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "龍瑞王",
+    "description": "駕祥雲朝山，見吉芝陀聖母吃人而怒，變作方僧潛入蕭家莊，顯本相捉拿聖母並施法懲罰。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "變作方僧、顯出本相、用遮鏡遮千里眼、用鐵寶丸塞住順風耳",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "龐喬",
+    "description": "通神橋下鬼兵頭領，頭戴金圈，率眾鬼兵夜出吃人，後被收服歸順並受封為混炁元帥。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "金刀",
+    "magic": "",
+    "ending": "受封"
+  },
+  {
+    "novel": "四遊記",
+    "name": "龜、蛇",
+    "description": "龜形背有九宮八卦、三眼三尾；蛇形獨角金鱗鐵骨，後被收服並封為水火二將。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "龜、蛇二妖",
+    "description": "化為人形的龜與蛇，藏身古井欲害村民，後被祖師收服並願歸順上帝。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "搖身一變、化粟米大、藏身蓮藕與石榴樹",
+    "ending": "被收服"
+  },
+  {
+    "novel": "四遊記",
+    "name": "龜妖",
+    "description": "與蛇妖合謀，變作渡船，載人至半江後被沉沒以食人，作為安身之計。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "變化法術（變作渡船）",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "龜怪",
+    "description": "變作渡篙，後顯本相欲將祖師沉入水底，後見天書到而逃走",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "變作渡篙",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "龜蛇二妖",
+    "description": "天地生成、聞法成功的精怪，因洞中缺少夫人而捉拿太守與推官之女，與城隍神展開戰鬥。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "槍",
+    "magic": "龜變成大山，蛇盤於大山上",
+    "ending": ""
+  },
+  {
+    "novel": "四遊記",
+    "name": "龜蛇二怪",
+    "description": "生於武當巖下，在水火洞中修煉，自稱神通廣大、變化無窮，欲尋美貌女子同樂。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "變化無窮",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "九子小天王",
+    "description": "鬼母尊所生之九鬼子，由煞炁孕結而成，法身如四五歲孩童，歷劫不長，常現三頭六臂之相，性格兇暴，動則打佛罵祖。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "各有五般兵器",
+    "magic": "縮小神通、三頭六臂、拳腳功夫",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "剎魔",
+    "description": "能化人形，可坐在他人頭頂施法，使對方骨軟筋酥無法動彈，並能呼喚魔女與使用法寶。",
+    "gender": "female",
+    "category": "魔",
+    "weapon": "",
+    "magic": "使對方骨軟筋酥、呼喚魔女、使用法寶",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "剎魔主",
+    "description": "自稱剎魔公主，與月君結為姊妹，見曼尼與月君相迎後下坐獸執手笑談，言語風流，欲與月君結為夫妻或姊妹。",
+    "gender": "female",
+    "category": "魔",
+    "weapon": "",
+    "magic": "倏而兩三班梨園都寂無影響",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "剎魔聖主",
+    "description": "月君提及將來處分涵虛的魔王，具有處分權力的超自然存在。",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "劉千斤",
+    "description": "劉鐵臂之弟，膂力尤強，隻手舉起石獅子，嗣立為首，素性淫毒",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "劉聰",
+    "description": "劉千斤之子，善使兩條竹節鋼鞭，呼為鞭兒",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "兩條竹節鋼鞭",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "劉鐵臂",
+    "description": "乘時倡亂，自稱小霸王，盡滅鄒、楊之黨，率領羽黨出沒荊襄",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "劉長子",
+    "description": "劉千斤族姪，能挽勁弩，力透重鎧，綽號賽僕姑",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "勁弩",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "吸神娃",
+    "description": "魔女之一，執扇，還是處子。",
+    "gender": "female",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "大蜈蚣",
+    "description": "長數丈、節節燦爛的異物，箝住牯牛啖食，使行人迷失道路，屬山林異變所生之怪。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "天狼星",
+    "description": "被嫦娥斥為「潑怪物」，自稱奉上帝敕旨下界欲強娶嫦娥為后的星官，形態似星宿化身。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "妒婦",
+    "description": "因嫉妒成精的亡魂，化為廟宇中的形象，手持鐵叉迎戰二仙，最終被神烏啄殺化為齏粉。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "鐵叉",
+    "magic": "駕風",
+    "ending": "死亡"
+  },
+  {
+    "novel": "女仙外史",
+    "name": "姓唐的妖婦",
+    "description": "蒲臺縣化作婦人形體的狐精，傳邪教惑亂庶民，劫掠府庫軍器。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化作婦人",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "小王洪",
+    "description": "劉千斤部下，能妖術",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "",
+    "magic": "妖術",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "廣涵虛",
+    "description": "被月君法眼看出是有道行的存在，自稱家祖天師授記，因燕王逼迫下山及溫元帥斬馬靈等事被問罪。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "征側",
+    "description": "武陵蠻王，執矛，與征罰並列為魔女之一。",
+    "gender": "female",
+    "category": "魔",
+    "weapon": "矛",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "征罰",
+    "description": "武陵蠻王，執劍，與征側並列為魔女之一。",
+    "gender": "female",
+    "category": "魔",
+    "weapon": "劍",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "攝魂姑",
+    "description": "魔女之一，執扇，還是處子。",
+    "gender": "female",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "柳煙兒",
+    "description": "九尾狐狸，善戰且媚足勾魂，曾與林公子交戰致其身亡，後乞憐願守節服役。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "媚足勾魂，妖能攝魄",
+    "ending": "存活歸隱"
+  },
+  {
+    "novel": "女仙外史",
+    "name": "桃花煞",
+    "description": "魔女之一，落後八人中的第二個。",
+    "gender": "female",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "梅花孽畜",
+    "description": "化形為梅雪模樣的妖怪，面貌與真梅雪相似但鬢髮走路有異，自稱被梅花仙長睡熟後脫身。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "無",
+    "magic": "化人形",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "梅雪",
+    "description": "自稱聖夫人，被道者稱為狐精，誘騙道者進入洞門。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "毒龍",
+    "description": "由石龍放出的赤色長龍，遍身烈燄騰空，張牙舞爪，向鮑師噴出火光，被鐵杵神針刺入心窩後墮地僵死。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "遍身烈燄騰空、噴出一道火光",
+    "ending": "死亡"
+  },
+  {
+    "novel": "女仙外史",
+    "name": "狐精",
+    "description": "連黛之父與之交合，傳授連黛老狐幾種妖術",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "妖術",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "猴精",
+    "description": "盤踞在石壁半腰洞中的老猴，率領眾猴，被月君認定有脫逃與坑陷之心，遭鸞帶捆縛並遭責罰。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "一個筋斗跳上半空",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "眾魔女",
+    "description": "受剎魔主呼喚的群體，身分明確為魔女。",
+    "gender": "female",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "石歪膊",
+    "description": "劉千斤部下，能妖術",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "",
+    "magic": "妖術",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "空空兒",
+    "description": "魔女之一，被聶隱娘所聞名逃避。",
+    "gender": "female",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "計都星",
+    "description": "化現為秀才模樣，有兩隻鼠子眼睛，自稱蒲臺學內秀士，欲強娶柳煙為妻，被柳煙斥為瘋孽畜。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "連黛",
+    "description": "奇女，面如滿月身如紅玉，兩道劍眉如刷漆，乃狐精所生，傳授老狐幾種妖術，馬上慣使兩柄飛叉",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "兩柄飛叉",
+    "magic": "老狐幾種妖術",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "道人",
+    "description": "被蒼頭指稱為拐帶女眷的院主，能化白氣飛遁，被月君斥為孽畜。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "狼牙棒",
+    "magic": "化白氣飛遁",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "金背蝦蟆",
+    "description": "因嫉妒廣寒宮三足玉蟾而墮落成妖，能吐出邪氣侵凌月魄，其光華如火，所射之處血肉糜爛、鬼神渙散。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "吐出邪氣侵凌月魄",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "雷一震",
+    "description": "女將帳外出現的超自然存在，自稱欲朝謁帝師，被女金剛斥為死後作祟之靈。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "青青兒",
+    "description": "魔女之一，被聶隱娘所聞名逃避。",
+    "gender": "female",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "馬猴",
+    "description": "修煉八百餘年的猴精，化現為白面文人端姑形相，自稱與端姑有夙緣，因淫污閨女被月君制服。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "修煉八百餘年、化人形",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "馬靈",
+    "description": "從青州來的妖怪，被溫天君誤認為女將而斬殺，其魂魄被護壇神兵鎮住後由功曹押送冥司定罪。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "送入冥司定罪"
+  },
+  {
+    "novel": "女仙外史",
+    "name": "魔主",
+    "description": "收服武墨並宣稱將使其轉世為風流帝主的魔道領袖",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "魔僧",
+    "description": "被月君與魔主提及並降伏的對象，因見佛祖神仙而惱怒，被稱為魔僧。",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "魔女",
+    "description": "受剎魔呼喚而來，協助其取法寶並燒毀九品蓮臺及大字牌。",
+    "gender": "female",
+    "category": "魔",
+    "weapon": "",
+    "magic": "使用各種法寶",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "魔王",
+    "description": "玄髮青鬟，玉骨脂膚，穿勝鮫綃金衣與飛霞帔，裙拖八幅雲華，靴著錦袎，顏如皎月，眸光殺氣，虛度三千餘歲處子之身，實為億萬百劫槍刀出色的魔王。",
+    "gender": "female",
+    "category": "魔",
+    "weapon": "槍",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "鳩盤茶",
+    "description": "魔女之一，落後八人中的第一個。",
+    "gender": "female",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "鳩盤荼",
+    "description": "面如傅粉卻橫煞紋，唇藏利刃，眸光似黑水，眉翠如陰山，身穿古怪衣裳，裙襪希奇，能殺丈夫的異物。",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "女仙外史",
+    "name": "鹿怪",
+    "description": "從天上擲下的大白鹿，被月君指責污穢神仙洞天、荼毒良家婦女並造成白骨冤魂，最終被神劍劈為四段。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "封神演義",
+    "name": "三妖",
+    "description": "妲己等三位修煉成精的妖妃，因劫營失敗而向紂王告別，各自投生。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "各自投生"
+  },
+  {
+    "novel": "封神演義",
+    "name": "九尾狐狸",
+    "description": "在恩州驛迷死蘇妲己，借竅成形，惑亂天子，被姜子牙識破真身並下令斬首。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "借竅成形",
+    "ending": "被斬首"
+  },
+  {
+    "novel": "封神演義",
+    "name": "九尾狐狸精",
+    "description": "三妖之一，即妲己，修煉成精的狐狸，與楊戩、雷震子、韋護交戰時用雙刀架住雷震子的黃金棍，後與同伴逃走。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "雙刀",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "九頭雉雞精",
+    "description": "三妖之一，與妲己、胡喜媚同為修煉成精的雉雞，被楊戩稱為孽怪，與楊戩、雷震子、韋護交戰後架妖光逃走。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "劍",
+    "magic": "隱妖形、化清風；架妖光",
+    "ending": "被斬首"
+  },
+  {
+    "novel": "封神演義",
+    "name": "五色神牛",
+    "description": "黃飛虎騎乘的靈獸，能催開助戰，被歸類為修煉成精的動物。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "千年狐狸",
+    "description": "借妲己屍體成形，迷惑紂王，實為千年修煉成精的狐狸。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "吸去魂魄、借體成形",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "千年狐狸精",
+    "description": "被蘇妲己召入宮中，隱去妖形托身宮院，任務是惑亂君心以助武王伐紂成功，不可殘害眾生。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "隱妖形、化清風",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "吳龍",
+    "description": "被哪吒九龍神火罩罩住後化青光而去，後文楊戩稱其為妖怪之相。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "兩口雙刀",
+    "magic": "妖氣迷人；化青光而去；化青氣；化青光",
+    "ending": "死亡"
+  },
+  {
+    "novel": "封神演義",
+    "name": "呂岳",
+    "description": "九龍島煉氣之士，面如藍靛，髮似硃砂，三目圓睜，騎金眼駝，因截教門人被侮而率門人伐西岐。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "寶劍",
+    "magic": "煉氣",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "大鵬",
+    "description": "羽翼仙，因誤食麵點心而遭燃燈道人懲罰，後被吊於松樹上，承諾改邪歸正並拜燃燈為師以修歸正果。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "被吊在大松樹上"
+  },
+  {
+    "novel": "封神演義",
+    "name": "妲己",
+    "description": "紂王寵妃，在宮中惑亂君心，設計酒池肉林並殘害宮人，原文指出其為妖孽，二更現原形以血食養妖氣。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "雙刀",
+    "magic": "現原形、養妖氣；妖風；迷惑人",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "常昊",
+    "description": "持鎗與哪吒交戰，被神火罩罩住後化赤光而去，後文楊戩稱其為妖怪之相。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "無；鎗",
+    "magic": "腳下起旋風捲黑霧、吐毒氣；化赤光而去；借黑氣；化青氣",
+    "ending": "死亡"
+  },
+  {
+    "novel": "封神演義",
+    "name": "張奎",
+    "description": "被哪吒燒死後魂魄未散，能遁地而行，趁夜潛入周營行刺，最終因無法成功而退回。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "刀",
+    "magic": "遁地",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "怪物",
+    "description": "臉分五色（赤白黑青黃），巨口獠牙，吐放霞光，能引發狂風惡火、金蛇閃電，導致萬物崩毀、千門盡倒的龍岡異物",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "叉",
+    "magic": "呼風喚火、吐放霞光",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "戴禮",
+    "description": "袁洪副將，梅山七怪之一，與哪吒、楊戩交戰，能吐紅珠現光華，最終被楊戩所殺。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "雙刀",
+    "magic": "口內吐出一粒紅珠，有碗口大小，現出光華",
+    "ending": "死亡"
+  },
+  {
+    "novel": "封神演義",
+    "name": "敖光",
+    "description": "龍王，被哪吒抓下鱗甲，痛傷骨髓，被迫化小青蛇被帶回陳塘關",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "龍會變化",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "朱子真",
+    "description": "梅山豬怪，採天地靈氣、吸日月精華修成人形，後被楊戩逼現原形為大豬，跪伏周營轅門。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "劍",
+    "magic": "足下陰風簇擁、噴黑煙現本相；化人形、吞人；採天地靈氣，吸日月精華，修成人形",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "李興霸",
+    "description": "戴魚尾金冠，穿淡黃服，面如重棗，一部長髯，身高一丈五六尺，與三位同伴同為九龍島道者，自稱要往西岐破武王。",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "劈地珠",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "柏鑑",
+    "description": "軒轅皇帝總兵官，因大破蚩尤被火器打入海中，化作遊魂埋沒千載，現赤條條人形求救，後被子牙超度隨往西岐。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": "被超度"
+  },
+  {
+    "novel": "封神演義",
+    "name": "梅山豬怪",
+    "description": "面如黑漆、長唇大耳、眼露光華、掃帚眉，身穿皂服，周身散發冷氣的兇惡豬形異物，後化為周營將領。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": "存活歸隱"
+  },
+  {
+    "novel": "封神演義",
+    "name": "楊森",
+    "description": "戴蓮子箍，似陀頭打扮，穿皂服，面如鍋底，鬚似朱砂，兩道黃眉，身高一丈五六尺，與三位同伴同為九龍島道者，自稱要往西岐破武王。",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "楊顯",
+    "description": "羊精，借「羊」成姓，是梅山一夥的妖怪，頂生二角，面如傅粉，海下長髯。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "火靈聖母",
+    "description": "佳夢關守將，自稱非貪生怕死而納降，實為救郡生靈；後復仇下山，操演三千赤身披髮、背貼紅紙葫蘆、腳書符印的熊彪大漢，騎金眼駝，隱有火龍兵。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "未明示",
+    "magic": "火龍兵",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "狐狸",
+    "description": "採天地之靈氣、受日月之精華修煉成精，化作五色袍分、戴魚尾冠或盤龍雲髻的仙子仙姬形象，在鹿臺宴會紂王，雖變人形仍散發出狐狸騷臭。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "變化",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "狐狸精",
+    "description": "千年老狐，受日精月華、偷採天地靈氣，善能迷惑人，使軍士目瞪口呆、手軟不能舉刃。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "迷惑人",
+    "ending": "被監斬"
+  },
+  {
+    "novel": "封神演義",
+    "name": "玉石琵琶",
+    "description": "被三昧真火燒出原形的妖精，能化人形與子牙對話，後被妲己取回樓上彈奏取樂。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "被收服"
+  },
+  {
+    "novel": "封神演義",
+    "name": "玉石琵琶精",
+    "description": "出自南門外軒轅墳，化為人形身穿重孝的婦人，在朝歌宮中夜食宮人，後在御花園太湖石下顯現白骨，欲駕妖光回巢穴時被姜子牙識破並釘住妖光。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "繡鸞刀",
+    "magic": "隱妖形、化清風；化人形、駕妖光、變作婦人、顯白骨",
+    "ending": "被斬首"
+  },
+  {
+    "novel": "封神演義",
+    "name": "王貴人",
+    "description": "裝甲乘馬，與妲己、胡喜媚一同劫營，被姜子牙稱為妖怪。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "一口繡鸞刀",
+    "magic": "妖風",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "王魔",
+    "description": "靈霄殿四將之首，姓王名魔，因根行淺薄未能成正果而位列神道，自稱「道兄」，與聞太師對話後準備前往岐山。",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "劍；寶劍；開天珠",
+    "magic": "把狴犴一磕；騰雲",
+    "ending": "死亡"
+  },
+  {
+    "novel": "封神演義",
+    "name": "琵琶精",
+    "description": "妲己同黨之一，被擒後推至法場，默默無言。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "封神演義",
+    "name": "白猿",
+    "description": "被楊戩擒至轅門的白猿，能採天地靈氣、煉日月精華，頭落地後頸長白蓮花，可再生，最終被子牙用紅葫蘆中的法寶釘住並斬首。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "檀板",
+    "magic": "善能歌唱、火眼金睛；採天地之靈氣，煉日月之精華，頭落地後頸長白蓮花可再生",
+    "ending": "被斬首"
+  },
+  {
+    "novel": "封神演義",
+    "name": "白馬",
+    "description": "梅山七怪之首，身披銀盔素鎧，左插狼牙箭右懸寶劍，橫擔賓鐵棍，白馬似神行，善能多變化，玄妙似人形，保紂滅周兵。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "賓鐵棍",
+    "magic": "善能多變化，玄妙似人形",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "石磯",
+    "description": "一塊生於天地玄黃之外、經過地水火風煉成精靈的頑石，被太乙真人以三昧神火燒煉出真形，最終被開殺戒（死亡）。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "封神演義",
+    "name": "石磯娘娘",
+    "description": "頑石成精，採天地靈氣，受日月精華，得道數千年，尚未成正果，自恃凶暴與太乙真人衝突。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "寶劍",
+    "magic": "八卦龍鬚帕、九龍神火罩",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "羊精",
+    "description": "梅山七怪之一，頭生雙角，白面長鬚，身披頂上金冠與柳葉甲，在孟津被擒斃。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "將身斃"
+  },
+  {
+    "novel": "封神演義",
+    "name": "羽翼仙",
+    "description": "現出大鵬金翅鵰本像，張開二翅飛在空中遮黑半邊天",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "胡喜媚",
+    "description": "裝甲乘馬，與妲己、王貴人一同劫營，被姜子牙稱為妖怪。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "兩口寶劍",
+    "magic": "妖風",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "花斑豹",
+    "description": "高友乾所騎的斑紋豹子",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "花狐貂",
+    "description": "魔禮壽從豹皮囊中放出的獸類，被稱為「寶貝」，只知吃人，後被楊戩捏死撐成兩段。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "現形如白象；化作白象；咬食",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "虯首仙",
+    "description": "被文殊廣法天尊用綑妖繩擒獲，原形為青毛獅子，被收服後成為文殊菩薩的坐騎。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "被收服"
+  },
+  {
+    "novel": "封神演義",
+    "name": "袁洪",
+    "description": "見二將精奇而歡喜，縱馬沖殺姜子牙，被楊任五火扇燒死馬匹後預先逃走，後文楊戩稱其為妖怪之相。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "棍；鐵棍；開棍",
+    "magic": "預先走了；化白光；變化多端；化一道白光；變化之術；四象變化、思山即山、思水即水、想前即後、想後即後",
+    "ending": "被收服"
+  },
+  {
+    "novel": "封神演義",
+    "name": "趙公明",
+    "description": "峨嵋山羅浮洞妖仙，因道友被破、六友被壞及趙江被弔而心生怨恨，下山與姜子牙見高低，提鞭縱虎來戰，神光閃灼如電，法力驚人。",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "鞭；鞭、金蛟剪",
+    "magic": "神光閃灼如電；定海珠（祭于空中，有五色毫光，能致神仙觀之不明、瞧之不見，一刷即打倒對手；以符印壓住元神）",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "金光仙",
+    "description": "因慈航道人歌罷而躍身出戰，自稱要拿慈航道人，仗手中劍飛取，後入四象陣發開符印與無窮法寶治敵。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "劍",
+    "magic": "四象陣符印、無窮法寶",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "金大升",
+    "description": "梅山七怪之一，身高一丈六尺，頂生雙角，捲嘴尖耳，身披金甲紅袍，騎獨角獸助袁洪作戰。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "三尖刀；刀",
+    "magic": "腹內煉成牛黃，噴出來如火電一般；伏妖索",
+    "ending": "死亡"
+  },
+  {
+    "novel": "封神演義",
+    "name": "金翅",
+    "description": "頭挽雙髻，體貌輕揚，皂袍麻履，形異尋常，嘴如鷹鷙，眼露凶光，是蓬萊所生之怪物，得道無疆，能飛騰萬里。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "劍佩",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "陳奇",
+    "description": "督糧官，騎金睛獸，腹內修煉黃氣，噴出後可令敵人魂魄自散而落馬被擒。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "蕩魔杵",
+    "magic": "腹內一道黃氣，噴出口來，凡是精血成胎者，見此黃氣，則魂魄自散",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "陸壓",
+    "description": "西崑崙散人，被趙公明稱為妖道，持劍與趙公明交戰後化虹逃脫。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "劍",
+    "magic": "化一道長虹而去",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "雉雞精",
+    "description": "雉雞修煉成精，能化人形，參與紂王設宴變身計劃，後因有事推辭未赴宴。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "變神仙、變仙子、變仙姬",
+    "ending": "死亡"
+  },
+  {
+    "novel": "封神演義",
+    "name": "雷震子",
+    "description": "終南山雲中子弟子，面如藍靛，髮似硃砂，巨口獠牙，脅下生有雙翅，奉師法旨下山救父並退追兵。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "黃金棍",
+    "magic": "脅下雙翅飛空",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "風林",
+    "description": "能張口噴出黑煙，煙中現出碗口大小珠粒，以此法術將南宮适打下馬來並生擒。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "棒",
+    "magic": "口吐黑煙化為網、變出紅珠；張口噴黑煙，煙內現珠",
+    "ending": "死亡"
+  },
+  {
+    "novel": "封神演義",
+    "name": "馬元",
+    "description": "骷髏山白骨洞一氣仙，身不滿八尺，面如瓜皮，獠牙巨口，身穿大紅，頸掛人頂骨念珠與人半個腦袋，眼耳鼻中冒出火焰如頑蛇吐信。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "劍",
+    "magic": "念動真言，腦袋後伸出一隻神手",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "高友乾",
+    "description": "挽雙狐髻，穿大紅服，面如藍靛，髮似硃砂，上下獠牙，身高一丈五六尺，與三位同伴同為九龍島道者，自稱要往西岐破武王。",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "高明",
+    "description": "闖入周營中軍，與高覺一同被李靖等圍住，遭子牙作法並祭打神鞭擊殺，一靈往封神臺。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "封神演義",
+    "name": "高覺",
+    "description": "闖入周營中軍，與高明一同被李靖等圍住，遭子牙作法並祭打神鞭擊殺，一靈往封神臺。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "封神演義",
+    "name": "魔禮壽",
+    "description": "佳夢關魔家四將之一，用兩根鞭，囊裏有一物形如白鼠，名曰『花狐貂』。",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "兩根鞭；花狐貂",
+    "magic": "囊中花狐貂放起空中，現身似白象，脅生飛翅，食盡世人",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "魔禮海",
+    "description": "佳夢關魔家四將之一，用一根鋡，背上一面琵琶，上有四條弦，也按『地、水、火、風』。",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "鋡、琵琶；琵琶",
+    "magic": "撥動絃聲，風火齊至，如青雲劍一般",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "魔禮紅",
+    "description": "佳夢關魔家四將之一，秘授一把傘，名曰『混元傘』，傘上有祖母綠、祖母印、祖母碧、夜明珠、碧塵珠、碧火珠、碧水珠、消涼珠、九曲珠、定顏珠、定風珠及珍珠穿成四字『裝載乾坤』。",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "混元傘；混元珍珠傘",
+    "magic": "混元傘撐開時天昏地暗日月無光，轉一轉乾坤愰動",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "魔禮青",
+    "description": "佳夢關魔家四將之長，長二丈四尺，面如活蟹，鬚如銅線，領兵住扎北門。",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "長鎗、青雲劍；青雲劍；白玉金剛鐲",
+    "magic": "青雲劍上有符印，中分四字『地、水、火、風』，風乃黑風內有萬千戈矛；火則空中金蛇攪遶，遍地黑煙烈焰燒人；祭起地、水、火、風",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "龍鬚虎",
+    "description": "自少昊時生，採天地靈氣，受陰陽精華，已成不死之身，因申公豹誘惑而欲吃姜尚延壽。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "採天地靈氣，受陰陽精華，不死之身",
+    "ending": ""
+  },
+  {
+    "novel": "封神演義",
+    "name": "龜靈聖母",
+    "description": "西方教中修煉成精的龜類妖物，能化人形，因不知進退而與接引道人交手，最終被念珠擊中現出原身並被收服。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "寶劍；日月珠",
+    "magic": "現原身（化為大烏龜）；祭日月珠",
+    "ending": "被收服"
+  },
+  {
+    "novel": "後西遊記",
+    "name": "三妖精",
+    "description": "隨從殺惡大王，圍攻師徒並議論分食四人，其中一人指沙彌，一人指小行者。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "不老婆婆",
+    "description": "大剝洞中的女妖頭目，自稱不計較被比作蛆蟲，欲留唐半偈做孫悟空的對頭以耍棒作樂。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "玉火鉗",
+    "magic": "弄一陣狂風",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "九尾狐狸",
+    "description": "前世為猛虎，因吃狐狸多而輪迴變為九尾狐狸，修煉多年能變化人形，現化作佛容哄騙太后，後被如來點破原形並指示填孽之法。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "巧能變化",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "劫惡妖",
+    "description": "與殘惡、忍惡二大王一同作戰的妖魔，被小行者用計擊殺。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "槍",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "後西遊記",
+    "name": "反惡妖",
+    "description": "被小行者稱為「一山之主」的妖怪，殺死眾惡大王後滿心快活，能化人形與小行者對話，最終被孫履真（孫悟空）誅殺。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "刀",
+    "magic": "",
+    "ending": "被孫履真打殺"
+  },
+  {
+    "novel": "後西遊記",
+    "name": "吮得出",
+    "description": "行尸大王手下六個妖賊之一，名號暗示其具備吸取能力。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "嗅得清",
+    "description": "行尸大王手下六個妖賊之一，名號暗示其具備嗅覺能力。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "大力鬼王",
+    "description": "坐在寶座上，見黃門鬼驚慌失措，詢問禍事詳情。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "妖怪",
+    "description": "攝走唐半偈並將其摔在洞中地下的超自然存在，手持藤鞭質問佛法，因唐半偈元神不散而難以動手。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "藤鞭",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "媚陰和尚",
+    "description": "由沙羅漢遺下的九個骷髏頭沾佛力修煉而成的人形妖怪，堆砌殘骨建窀穸庵修行，周身陰氣昏慘冷淒。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "尖刀",
+    "magic": "枯骨作祟、借佛法之靈、聚能散；修煉成形、御風行水、攝人入庵",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "孫小聖",
+    "description": "自稱孫小聖，被天兵稱為妖猴，手持鐵棒，拔毫毛變小猴，帶仙桃仙酒欲回洞府分賜子孫。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "鐵棒",
+    "magic": "拔下兩根毫毛，變做兩個小猴子",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "小行者",
+    "description": "手持鐵棒，形容甚怪，聲勢甚凶，自稱孫老爺，強行闖入朝門索要師弟。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "鐵棒",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "幾個女妖",
+    "description": "不老婆婆的從屬，負責將唐半偈推扯押送到大剝洞中收藏。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "忍惡大王",
+    "description": "殘惡大王的同伴，提出用石塊斷路餓死和尚的計策。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "雙劍",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "惡鬼",
+    "description": "一群在國中作祟、指罵唐僧並欲將其綁去見小大王的亡魂，因唐長老正定心性而不敢近身，最終散去。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "想得到",
+    "description": "行尸大王手下六個妖賊之一，名號暗示其具備思慮或預知能力。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "慮塹",
+    "description": "解脫山七十二塹將軍之一，與疑塹一同上前質疑老妖的判斷。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "殘惡大王",
+    "description": "劫惡妖的同伴，與忍惡大王合謀設計困住和尚。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "斧",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "殺惡大王",
+    "description": "十個惡妖之首，領兵圍攻師徒，欲食和尚，性凶心毒，殺人無厭。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "刀",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "狐妖",
+    "description": "能化人形並現九尾原形的狐狸精，被豬一戒咬住後仍不痛，最終被釘耙鋤死。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "變化",
+    "ending": "死亡"
+  },
+  {
+    "novel": "後西遊記",
+    "name": "獾子精",
+    "description": "聽見葛藤被斬斷後現出獾子原形，躲入後洞地下鑽坑，後被小行者鐵棒搗中忍痛逃至洞外，被豬一戒用耙鋤頭擊殺。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "被殺死"
+  },
+  {
+    "novel": "後西遊記",
+    "name": "疑塹",
+    "description": "解脫山七十二塹將軍之一，對老妖的計策表示懷疑，認為白臉和尚可能有手段。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "看得明",
+    "description": "行尸大王手下六個妖賊之一，名號暗示其具備視物能力。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "眠尸大王",
+    "description": "皮囊山三尸大王之一，專喜吃生人血肉，慘虐異常。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "槍",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "立尸大王",
+    "description": "從山頭跳下撲向唐僧的妖魔，與小行者及豬一戒交戰。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "鉞斧",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "立得住",
+    "description": "行尸大王手下六個妖賊之一，名號暗示其具備站立或堅守能力。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "篡惡大王",
+    "description": "與逆惡妖一同前來會合，欲分食聖僧肉，後被反惡妖設計誘騙離去。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "精細魔",
+    "description": "奉總魔之命潛入剎女行宮後樓打探三個和尚動向的魔兵，原文稱其為「精細魔」，屬魔兵群體中的個別執行者。",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "缺陷大王",
+    "description": "由葛、滕兩姓乖戾之氣化生，神通廣大，據住正西上一座不滿山，能弄人顛倒、致人殘疾或死亡，並現深坑害人。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "顯神通、弄人顛倒、致人殘疾、現萬丈深坑；手往下一指，腳下現出千萬丈大深坑",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "老妖",
+    "description": "躲在地中修煉的妖怪，因金氣逼身而鑽出地面，欲抓唐僧報仇，被豬一戒與小行者追殺。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "雙鞭",
+    "magic": "金氣逼身",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "老婆婆",
+    "description": "自稱老乞婆，實為能化形、手持玉火鉗與沙彌交戰的妖怪，被沙彌稱為老怪物。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "玉火鉗",
+    "magic": "身法靈巧閃避、玉火鉗化白龍、鉗口變大口吞人",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "老怪",
+    "description": "前山與和尚廝殺的野獸所化之怪，率領千餘妖精與二三十個坑將，被豬一戒、沙彌及小行者聯手擊退後逃入洞中。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "大刀；刀；麻索",
+    "magic": "",
+    "ending": "逃入洞中"
+  },
+  {
+    "novel": "後西遊記",
+    "name": "聽得細",
+    "description": "行尸大王手下六個妖賊之一，名號暗示其具備聽覺能力。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "蛇丈八",
+    "description": "解脫大王麾下大妖，見眾妖擺開陣勢後挺槍攔住小行者，口出狂言要活捉和尚，並與小行者鬥法六七合。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "長槍",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "蛇丈八先鋒",
+    "description": "管截腰坑的頭領，被小行者鐵棒攔腰打做兩截而死。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "槍",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "後西遊記",
+    "name": "蜃妖",
+    "description": "被豬一戒與沙彌從內部夾攻搗斷脊梁、搗通皮肉後擊斃的妖怪，原文稱其皮裹住師父頭部使其無法從洞門出來。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "吐氣幻化城池市井、吞吃活物；吐氣結城、吐出墨黑毒氣；口吐毒氣、幻作城池市鎮；吐黑氣、幻化樓閣樹木、吞吸鳥雀居民、張大口吞人",
+    "ending": "死亡"
+  },
+  {
+    "novel": "後西遊記",
+    "name": "行尸大王",
+    "description": "皮囊山三尸妖怪之一，手持鋼刀從山腰跳出來襲擊唐長老師徒，自稱三尸大王。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "鋼刀",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "行尸妖",
+    "description": "隨小行者追擊而至的妖怪，見勢不妙駕雲化風逃離。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "駕雲化風",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "解脫大王",
+    "description": "解脫山中的妖怪，自稱大王，聚集千餘小妖，逢人殺獸，使山中絕無人聲。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "豬守拙",
+    "description": "長嘴大耳，十分醜惡，自稱是來拜唐半偈為師的妖怪。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "下半截鐵幡杆",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "逆惡大王",
+    "description": "與篡惡大王一同前來，被反惡妖假意邀請查看後山，實則遭反惡妖趁機斬殺。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "後西遊記",
+    "name": "造化小兒",
+    "description": "稟造化陰陽至精至靈之氣而生，能縱身山石嵯峨之中如虛空無礙，欲奈何孫小聖以保全體面。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "身在山石嵯峨之中往上一縱，那些山石就象虛空的一般，絲毫無礙",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "那怪",
+    "description": "在草中睡熟的妖怪，被小行者嚇醒後氣怒，拖鐵幡杆與小行者對打，後縱雲頭跳至空中。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "鐵幡杆",
+    "magic": "縱雲頭；化風",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "鉗口妖",
+    "description": "與眾妖一同在洞中說笑，趁沙彌不備將其推入後洞並參與捆綁，後被老怪用麻索套住。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "鎮殿將軍",
+    "description": "朝門鬼官之一，與黃門鬼一同上前質問小行者，後被黃門鬼攔住宮門。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "長嘴大耳的妖怪",
+    "description": "從香積廚灶下草柴堆裡跳出的妖怪，長嘴大耳，懵懵懂懂往外亂跑。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "閉不住",
+    "description": "老怪手下將領，自稱小將，奉命走出洞外與神僧講和，提出以溫柔兵將誘敵的計策。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "閉先鋒",
+    "description": "老怪麾下將領，被稱為「鉗口妖」，向大王進言鼓勵其點兵圍殺和尚，並稱呼對方為「狠和尚」。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "陰、陽二大王",
+    "description": "從陷坑兩旁鑽出的妖怪，趁豬一戒跌入陷坑時刺來攻擊。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "一條梨花白雪槍，一條三刃火尖槍",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "陰、陽二妖",
+    "description": "一伙妖精中的兩名成員，將唐長者等人橫拖倒曳扯下馬，並用兩條槍圍住沙彌，後與小行者交戰。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "兩條槍",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "陰陽二大王",
+    "description": "陰陽山的老妖頭領，號令大小兵將，與孫小聖等鬥法，後因計謀被識破而退入山中。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "魔王",
+    "description": "頭圓頸直，外相宛然羅漢，容肥如滿月，身靜若高松，性忍心貪。",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "後西遊記",
+    "name": "黃門鬼",
+    "description": "朝門鬼官之一，見小行者來勢洶洶不敢逃躲，上前質問後因恐懼慌忙跑入丹墀奏報大王。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "九江夫人",
+    "description": "烏魚所化之妖，身長數丈，為鄱陽老妖跟隨侍女，與蝦妖同被雷火珠擊殺。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "二女妖",
+    "description": "自稱修持一千六七百年的狐妖，向他人詢問採補男子真陽以滋腎水、補益丹道的功效。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "吳淵",
+    "description": "犯癸字惡氣而生、魂魄無依的遊魂，被法師收服後改名逐電，需聽從差遣打聽事件。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "御風而行",
+    "ending": "被收服"
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "夜叉",
+    "description": "綠髮綠面、面寬似鍋、目大如碗的丈八身軀異物，被稱為夜叉之祖與妖怪之爺，因鍾狀元與溫司馬的出現而遠避或潛逃。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "大白蟒",
+    "description": "從銀庫中走出，長數丈，高五六尺，口銜火球，嚇得家丁魂消魄散，後被于冰招引並騎乘飛向西去。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "口銜火球",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "大蛇",
+    "description": "身長數丈，頭生紅角，血口剛牙，滿身盡是金甲，冒煙突火，從山縫中逃竄的毒害生民之妖物。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "被雷火珠擊中腰間後，又被霹靂打在頭上，夭夭折折落在山峰之下（死亡）"
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "妖婦",
+    "description": "被火捲住無法逃脫，後現出原形為鰲魚，龍頭朱角，長數丈，張大口撲向不邪。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "駕妖雲、吐紅珠；化形為鰲魚",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "妖鼋",
+    "description": "能吐青氣抵禦木劍、張巨口吐毒、身軀巨大如山倒峽崩的修煉成精老鼋",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "吐青氣",
+    "ending": "被誅殺"
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "婦人",
+    "description": "狐狸死後所化人形，稱其母親修道將及千年，因于冰打死其母而前來報仇，威脅日後請同道碎屍萬段。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "小狐精",
+    "description": "化為人形的小狐妖，被稱為「小狐精兒」，在殿內與二女妖一同安撫侍女，邀請梅大姑娘飲酒壓驚。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "廣信夫人",
+    "description": "年久鰲魚修煉成精，盜竊壽仙衣護體，在江湖作惡並誘惑清俊少年。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "盜竊壽仙衣護體",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "張崇",
+    "description": "犯癸字惡氣而生、魂魄無依的遊魂，被法師收服後改名超塵，需聽從差遣打聽事件。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "御風而行",
+    "ending": "被收服"
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "熊精",
+    "description": "化日光天出現的熊類精怪，與龜怪一同在平川曠野作亂。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "狐女",
+    "description": "被放去如飛的狐妖女子",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "狐狸",
+    "description": "現原身為狗大狐狸，張牙舞爪，掣電般撲向于冰，後被雷火珠打死，皮肉燒黑。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "白龍夫人",
+    "description": "自稱數千年得道之仙，實則為妖，欲與于冰成就夫婦並傳道，後被于冰用雙針刺瞎雙睛，化為銀條魚。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "化成銀條魚"
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "秦尼",
+    "description": "自稱遊歷四海、道法神奇的女尼，能畫城召喚邪神，後向于冰求拜師。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "劍",
+    "magic": "畫城召喚邪神、天昏地暗、蕾雨交作、斗大冰塊如雨點般打下",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "翠黛女妖",
+    "description": "稱自己為女妖，與他人對話，暗示其為修煉成精的動植物或器物所化。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "老鯤魚精",
+    "description": "修煉五千餘年的鯤魚精，能化人形，率領衆妖魚在饒州、九江等地作祟，將《天罡總樞》吞入腹中。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "弄神通、揭去符籙、雷火不能傷、刀劍不能入",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "蒼白狐狸",
+    "description": "被于冰畫符拘來的白色狐狸，能聽懂人語並點頭回應，顯為修煉成精之靈物。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "聽懂人語、點頭回應",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "蒼白老猿猴",
+    "description": "修煉幾千餘年的猿猴，因舊緣不斷而隨謝姓女子轉生，曾致其兩次殞命，後轉生人身與謝二混為夫妻。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "駕雲霧、口誦仙訣、摧雲法",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "蝦妖",
+    "description": "蝦所化之妖，身長五丈餘，為九江夫人跟隨侍女，與烏魚妖同被雷火珠擊殺。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "蟒頭婦人",
+    "description": "化為蛇形，紅頭杏黃角，黑身子遍身雪白碎點，約一丈餘長，碗口粗細，將陳如玉綁住並刺其鼻孔吸食鮮血。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化形、用尾刺鼻孔吸食鮮血",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "行妖",
+    "description": "剛牙利爪似老猿而尾尖，嘴凹腮縮象蒼狗而腿短，身軀肥大，毛皮黃白，吃人畜定八九十個，需煉氣血一二千載。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "赤發環眼大鬼",
+    "description": "赤發環眼，與一婦人同站於女廟東廊下，被于冰視為鬼類。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "赤發藍面之物",
+    "description": "赤發藍面，海口鋸牙，身約五尺，手持大杵，從西北火光中迸出，被珠擊散後化紅光衝空而去。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "大杵",
+    "magic": "",
+    "ending": "化紅光一縷，衝空而去"
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "超塵",
+    "description": "于冰派去護送姜氏主僕至成安縣的鬼差之一，受命加倍小心誠敬，違者將被擊散魂魄。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "逐電",
+    "description": "于冰派去護送姜氏主僕至成安縣的鬼差之一，與超塵同受命護送並取回神符。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "那婦人",
+    "description": "能化人形、居住在絕大桂樹中的精怪，被冷于冰視為妖孽。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "錦屏女妖",
+    "description": "自稱錦屏女妖，欲試探對手",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "面若死灰女人",
+    "description": "紫襖紅裙，走動如風，面若死灰無血色，雙眼閃閃灼灼，于冰判斷其非人類，非鬼即妖。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "飛紅仙子",
+    "description": "泰山狐狸修煉一千四百年所化之妖，假變翠黛與于冰弟子溫如玉成奸，後被擒打死，奪舍投胎再世修持晉封仙姑。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "晉封明霞仙姑"
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "騰蛟大王",
+    "description": "自稱妖王，圓睜怪眼，大罵來者盜竊其兄寶珠，並質問對方為何不向其屈膝求生。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "魚精",
+    "description": "一千五六百年修成的魚類成精，能呼風喚雨、走石飛砂，會變化且持有邪寶，身穿上元夫人壽仙衣，刀劍水火法寶俱不能入。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "呼風喚雨、走石飛砂、變化、持有邪寶、身穿壽仙衣",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "黃龍",
+    "description": "翠黛解下絲絛後化成的千尺餘長黃龍，張邪舞爪，將眾人圈住。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "絲絛化龍、張口吸人",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "鼋",
+    "description": "頭大有丈許的鼋，被眾神推湧上江岸，被視為亙古未有的怪物，眾人欲殺之以除民害。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "龍頭鰲背",
+    "description": "白睛藍面，綠髮紅須，巨口血舌的妖王，率領數百妖兵出戰。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "三環兩刃刀",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "綠野仙蹤",
+    "name": "龜怪",
+    "description": "形態異常的龜類異物，與熊精一同在平川曠野出現。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "一鬼",
+    "description": "執筆立於室中，形若魁星，使張濟宇誤以為元魁先兆，後張濟宇落拓無成且骨肉相繼而死。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "三人魚精",
+    "description": "洞庭湖中的魚類成精，被汪疑父父子以魚胞所蹴。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "三娘",
+    "description": "與巧娘母子無家可歸，借廬棲止，自稱非鬼而是狐。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "主簿",
+    "description": "鬼王隨從吏，虎首人身，列侍於堂下。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "九郎",
+    "description": "自承為狐，化人形與醫者交往，因醫者未盡予藥而魂氣遊墟，最終痛哭離去。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化形、天魔舞",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "二青",
+    "description": "大蛇，能化人形，受主人囑咐後引路並帶人離開，過處林木為之中分。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形、引路、分林木",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "于去惡",
+    "description": "自稱非人而是鬼，在冥界擔任考簾官，能瞬間誦讀並吞燒書稿以代讀。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "吞燒書稿以代讀、頃刻誦讀數篇",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "兒",
+    "description": "地下亡魂，因思念母親而現形，自述已有家室並強捉前妻寇三娘來侍奉母親，協助生者家庭。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "六郎",
+    "description": "溺死於河畔的亡魂，因嗜酒沉醉而亡，已在此停留數年，能化形與人交談並暗中驅使許生獲魚以報答祭品。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "暗驅（暗中驅使他人）、化形",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "其父",
+    "description": "溺水身亡後化為鬼魂，以叢蘆覆蓋之墓及數目相符之墳冢顯現，實為高翁之父之魂魄，因生前好善救溺者而得葬於此。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "冤鬼",
+    "description": "古煤井主人因開採震動古墓，被龍飛相公決水溺死之四十三人魂魄，燐火浮游，高約人身之半，能化人形對話，受龍飛相公憐恤而暫得施食。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "前官之女",
+    "description": "前朝官員之女，被狐精蠱惑致死後，由眾狐以術法使其復活，自述飄然若狐，與劉生結為夫妻。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "眾狐以術生我",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "化為犬的女子",
+    "description": "夜間從樓上飄落的燈光化為犬，後變為女子與韓光祿私會，原文明確指出「心知其狐」。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化形",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "吏",
+    "description": "司札吏被擊斃後三日化作鬼魂，手持名刺來拜訪醉臥的主人，以諷刺其諱諱（如馬曰大驢、敗曰勝等）來挪揄其暴謬。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "刺",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "吟詩女子",
+    "description": "夜間在楊于畏牆外吟詩，聲如女子，哀楚細婉，次日只留紫帶無蹤，楊于畏悟其為鬼。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "四五人",
+    "description": "某乙夜宿古剎時所見，與已故教諭展先生同飲，後被某乙悟為鬼魂。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "四姐",
+    "description": "被囚禁於瓶中、能化人形並與外界對話的妖物，因遭妖物蠱殺親人而遭追捕。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "書符",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "土地夫人",
+    "description": "土地祠中出現的美人，自稱土地夫人，與王炳私通後在其死後仍頻繁造訪，被王妻斥為淫鬼。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "墮龍",
+    "description": "墮入北直界村中的龍，行重拙，入紳家後被銃炮轟出，在門外淺水中泥蟠三日，後隨大雨霹靂拏空而去。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": "逃脫"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "夜叉",
+    "description": "甯戚所懼之妖物，女子倩提及寺中無可殺者恐將以此物來襲，原文未詳述其具體形態或長期修煉成精之過程，僅作為威脅出現之異物。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "爪",
+    "magic": "驚散魂魄；水中推行如矢，瞬息千里；化形",
+    "ending": "化為蝴蝶"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "大鬼",
+    "description": "身高與屋梁齊，面色如老瓜皮，目光閃爍，張大如盆的巨口露出三寸長的疏齒，喉嚨發出呵喇聲，伸巨爪攫取孫太白。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "奔女",
+    "description": "夜間奔來的女子，自稱狐狸，容貌美麗，每日來與萬福同住並供給其日用所需。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "女",
+    "description": "甯妻所生之女，因甯妻病廢而由母劬勞所生，後甯妻得此女則逸甚，心德之，日漸稔親愛如己出，竟忘其為鬼，不忍晚令去，留與同臥起。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "每夜起誦准提、金剛諸經咒；以符繫僕人股並驢耳上，縱轡極馳，目不容啟，耳後但聞風鳴；投生、遷延人間、附身；化身人形、分身術、轉眼化為鸚鵡；化人形、束薪爇火後瞬間煙蔽房屋並震殺術士；化人形、變物為金；變物為金、令金帛亡去",
+    "ending": "逃脫"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "妖物",
+    "description": "溺死於錢塘江的十九人，被妖物所食，後因得罪錢塘君而遷移至洞庭湖。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "妖狐",
+    "description": "自稱妖狐，能化人形（垂髫少女、姝麗），與宗生相戀，剖臍下生子，後因夙業償滿告別。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形、化怪石",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "妮子",
+    "description": "與湖客飲酒的女子，被孜殺死後化為狐狸。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "妻",
+    "description": "聶鵬雲亡妻，因感念丈夫悼念而向地下主者請求暫回人間幽會，後因丈夫另娶而憤怒離去，最終在新婚之夜出現並掐傷新婦。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "化形、掐膚肉",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "媼",
+    "description": "督婢作羹的老婦，被孜射殺後化為狐狸。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "嫗",
+    "description": "劉生家中老婦，實為狐所化，後被劉告知真相。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "嬰寧",
+    "description": "化為女子形貌，實為枯木所化，因水淋竅中藏有巨蠍而致人痛苦，被鄰人指控為妖異。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "孽業魅鬼",
+    "description": "原為老嫗，因與人皮相合行淫而化厲，人皮劃然脫落後臥嗥如豬，最終被道士斬首並收服。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "人皮化形、變作濃煙",
+    "ending": "被收服"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "寇三娘",
+    "description": "已投生後被亡魂強捉回來的妻子，雖非女人形貌（原文：雖非女人），但能操作、執炊，並勸慰岳母，接受金帛饋贈。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "封",
+    "description": "自稱狐妖，因愛慕十一娘而化形，後坦白身分並離去。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "吐納、化人形",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "小宦",
+    "description": "長成後容貌韶秀，被眾人知曉為狐兒，具有狐妖特徵。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "小物",
+    "description": "陰雨晦瞑時出現於讀書樓的小生物，有光如螢，蠕蠕而行，過處留黑跡，盤卷上書卷，後化為頭大於瓮、身數十圍的巨物，發聲嗤然，騰霄而去。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "化形、騰霄、發光",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "小狐",
+    "description": "張生騎馬時隨行的狐精，能化人形並與張生對話，指示張生如何辨識其跟隨。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "少婦",
+    "description": "宅中故主之亡魂，因生前自縊而死，夜間顯現於壁門後，容貌齒列少好，試圖以長帶誘引活人代替其死。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "顯現於壁門後、手持長帶",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "少年",
+    "description": "能化鴞飛出並作笑聲的異類",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化為鴞",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "巧娘",
+    "description": "原為毛家小郎子之妻，因丈夫十八歲時病成閹人，鬱結含恨而死，魂魄暫居人間。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "巨人",
+    "description": "太行山中出現的異物，身高與樹相等，眼睛如盎，嘴巴如盆，牙齒長約一尺，非長期修煉成精之妖，屬天地異變所生之怪。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "吸吞人",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "巨物",
+    "description": "南海夜間浮現於水面，形如山岳，雙眼大如初升之日，光芒四射照亮大地，後縮入水中，被當地人視為異象。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "巨狼",
+    "description": "謝家子女被殺後衝門躍出的巨狼，吞噬了謝家子女，導致謝云發現家中慘劇。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "恆娘",
+    "description": "自述為狐，幼遭繼母之變被賣入朱家，與朱益善相戀數年，後因老父尸解而離去。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "愛卿",
+    "description": "被高公子招去侑酒的女子，死後魂魄滯留人間，因不貞被老嫗（其母）責罵，最終被老嫗擊斃。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": "被擊斃"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "晚霞",
+    "description": "吳江名妓，因龍宮法禁嚴恐遭撻楚且不得見阿端，潛投江水後被客舟拯起，後與阿端結為夫妻並生子，最終被王欲強奪。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "朱生",
+    "description": "於七之難中遇害的萊陽生，化為人形造訪故友，欲為其寡居的女甥說媒。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "李氏",
+    "description": "自稱良家女，實則為狐妖，年僅十五六，單袖垂髫，風流秀曼，手冷如冰，以情緣為由欲與男子私通。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形、手冷如冰",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "梅女",
+    "description": "封之妻，死後魂魄未散，張目吐舌，顏色變異，手持長簪刺人耳。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "長簪",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "母",
+    "description": "妮子與媼的母親，被孜剝皮後藏於囊中。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "洮水八大王",
+    "description": "自稱南都舊令尹，實為洮水之精，化人形與馮生結交，設宴款待。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "湘裙",
+    "description": "仲之妻，人鬼，能操杖逐鬼，但荏弱被傷，最終與葳靈仙一同出現在陽臺。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "杖",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "溫姬",
+    "description": "許娼家中已故女子，因慕公子風流而背媼私會，後被公子姊夫宋氏窺見並告知其死訊，方知為鬼。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "濰水狐",
+    "description": "化為人形的狐妖，與男子相戀並育有子女，後因丈夫被殺而悲憤",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "燕兒",
+    "description": "富室張姓之女，十五歲不汗而死，後復甦，自稱「真鬼耳」，借軀以生，形貌曾腫大後復原。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "牛首阿旁",
+    "description": "鬼役，頭生牛首，負責執持亡魂至油鼎受刑。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "利叉",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "牡丹花妖",
+    "description": "化為曹國夫人，與生者相會，因被猜疑而帶子遠遁，後化為牡丹花叢。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形、抱兒、舉兒",
+    "ending": "存活歸隱"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "狐",
+    "description": "假寓朝天觀中與道士為玄友的狐狸，因郊祭時諸神清穢而遁走，後因被靈官發現糞除而逃至黃河及溷中，最終投水自濯並蟄隱穴中，臨別囑咐道士隱身他去。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "石",
+    "magic": "撮頤以舌度紅丸入喉、接吻而呵之；操控瓦礫磚石、化人形、附身婢女；化人形；化人形、纏祟；化而為狐；化人形、惑人；化人形、飛行、幻化場景；化人形、拋擲器物、剪去布帛、埋死鼠糞穢、使婦人坐衣笥上生煙焚衣；化人形、模仿西王母容貌；化為人形、隱形；光自兩眸出；將人吸入被囊中",
+    "ending": "被收服"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "狐仙",
+    "description": "女子形，衣服炫麗而顏色黑醜，自稱狐仙，因憐慕穆生枯寂而來，後因穆生厭棄而現原形為貓首猧尾之怪獸，並施法割去術士一耳、咬斷穆生手指。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "空字串",
+    "magic": "以甌水灌之使屍體甦醒；變現元寶、變現金珠、畫符無效、變現貓首猧尾之獸、唆使獸咬人、割耳、咬斷手指；以手按腹摩治疾病、瞬間變現家財（土莝無席變為氈席衾褥、滿室銀光紙裱貼變為精潔諸物及肴酒）、化形",
+    "ending": "空字串"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "狐女",
+    "description": "夜間來訪與伊袞同寢的女子，後在崑侖山中為其建造金屋暫避虎狼，實為修煉成精的狐狸所化。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形、探袖取物、彈指；化形為人、踏過牆上坎窞、瞬間建造金屋後又使其消失",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "獰鬼",
+    "description": "面翠色，齒巉巉然如鋸，鋪人皮於榻上執彩筆繪畫後披於身遂化為女子",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "鋪人皮於榻上執彩筆繪畫、披皮化形",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "獸首人身，毛周遍體，長如馬鬐，深黑色；牙粲群蜂，目炯雙炬",
+    "description": "夜間入室偷食剩肴並嗅聞被褥的異物，形態為獸首人身、全身長黑毛如馬鬃，牙齒鋒利如蜂群，雙眼明亮如火炬。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "玉版",
+    "description": "牡丹花妖的同伴，與曹國夫人一同出現，協助抱兒。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形、抱兒",
+    "ending": "存活歸隱"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "畫妖",
+    "description": "壁間挂子昂畫馬幀中一匹毛色渾似黑質白章且尾處被香炷燒斷的馬，實為畫中馬所化之妖。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "畫皮",
+    "description": "人面蛇身，披畫皮以偽裝成美女，實為厲鬼所化之妖物，專食人心",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "披畫皮變人形",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "短衣人",
+    "description": "蒿里山東四司隸役，自稱非生人，負責勾集亡魂，因主角建橋延壽而免除其死期。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "勾集亡魂、上報城隍與冥司",
+    "ending": "存活（因建橋功德免死並告別主角）"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "穆情懷",
+    "description": "狐附身於人，能發音響與賓客談論，並預知郡中官員情況",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "狐附身、發音響",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "章氏阿端",
+    "description": "亡故二十餘年的女子，因生前被丈夫折辱憤悒夭逝，葬於宅下，化為鬼魂居住於荒亭。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "紅玉",
+    "description": "自述為狐，夜行見福兒啼哭而抱養於秦，後攜兒歸來與生團聚，並協助其重建家業。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "絳雪",
+    "description": "耐冬花精，化為人形與生者相會，後隨生者入山，最終因耐冬被斫而死。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "縊鬼",
+    "description": "十年前梅氏故宅中自經身亡的女子魂魄，因屋梁未斷、舌不得縮而顯現於牆上，後請求斷梁焚屋以解怨，得償後顯現謝恩並與主角對弈。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "群鬼",
+    "description": "戴近宗（戴）死後因怨氣或執念未散而形成的亡魂，被稱為「群鬼」，受戴生前所化之「翁」支配，負責監視並最終送戴返回人世。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "翁",
+    "description": "自稱來自秦中，能預知大難，與李益結交並頻繁宴請，後自曝身份為狐。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "老大婢",
+    "description": "章氏阿端的隨從鬼魂，外貌猙獰（攣耳蓬頭、臃腫無度），受阿端指使來驅趕生人。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "老狐",
+    "description": "被赤城道士拘禁於玄帝觀廚下，因石秀陳述其子（石秀岳父）之詐而羞愧，曾塞身入灶，後被釋放搖尾而去。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "被擒"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "聶小倩",
+    "description": "女鬼，被樹精姥姥控制，在蘭若寺誘惑男子吸取精氣，後被寧采臣與燕赤霞所救並超度。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "吸取精氣、幻術",
+    "ending": "被超度"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "胡養真",
+    "description": "自稱養真，姓胡，實為狐仙，形貌古樸，能化人形與秀才共論古今經義。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "舜華",
+    "description": "施家三女，自稱狐仙，與張生有夙緣，能化人形並操控空間（村舍忽現忽無），欲以門戶相託。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形、操控空間（村舍忽現忽無）、千里一息",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "花姑子",
+    "description": "原為青鳳蝶，修煉成人形，與寧采臣相戀，後為救寧采臣犧牲自己。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形、操控蝴蝶",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "苗",
+    "description": "能化虎撲殺士人的山林異物，後轉化為鬼魂（苗氏之倀）等待替身。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "",
+    "magic": "伏地大吼立化為虎",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "苗氏之倀",
+    "description": "苗死後所化之鬼魂，需再殺一士人方可相代，託言三日後蒼龍嶺下見噬於虎者即為替身。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "葛巾",
+    "description": "白牡丹花精，化為人形與曹子建相戀，居於牡丹園中",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化形、操控牡丹花",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "葳靈仙",
+    "description": "鄰女，被稱為「佳人」，能化人形，與湘裙往還，誘惑男子後使其病不起，最終與湘裙一同出現在陽臺。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "裂紙作符、焚符召人、化人形",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "蓮",
+    "description": "女子，窈娜美麗，實為鬼魂，令男子心生憐惜與悲愴",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "蓮香",
+    "description": "早夭的李通判之女，魂魄未散，化形為女子與生者相會，自述死後春蠶遺絲未盡，非採補之狐，亦非害人之鬼。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "神氣驗脈、化人形；化形為人；還魂、化人形",
+    "ending": "死亡"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "虛肚鬼王",
+    "description": "考弊司之主，鬈髮鮐背，鼻孔撩天，脣外傾不承其齒，掌管對秀才割髀肉之舊例。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "蛇",
+    "description": "被冥王笞打後化為蛇，囚於幽室後緣壁而出，伏身茂草，後臥草中當路被車壓斷為兩。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": "被車壓斷為兩"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "蛇精",
+    "description": "化為女子形態，能起死回生，因報恩而現，後因男子焚其穴而消失。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形、起死人肉白骨、蛇血治病",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "褚",
+    "description": "褚生，因感念高誼而附身於陳生代捉刀，三場考試完畢後即將投生，最終伸兩掌命陳書「褚」字以誌別，隨後離去。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "附君體",
+    "ending": "投生"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "詹氏兒",
+    "description": "蘇州詹氏之子，六歲被妖僧迷殺，冤閉窮泉，後被李生昭雪，託生為其子，形態若隱若現、恍惚如煙霧。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "金毛犼",
+    "description": "童子騎乘之馬，踏水不波，後化為高丈餘的金毛犼，顯現為修煉成精的異獸。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "踏水奔騰、化形",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "阿端",
+    "description": "晚霞之夫，原為龍宮人物，死後魂魄堅凝如生人，與晚霞結為夫妻並生子，後因家巨富傳聞王邸而被王欲強奪。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "青鳳",
+    "description": "化為人形的狐妖，因叔父畏懼主角而曾化厲鬼嚇阻，後與主角相會並告知即將隨家遷居。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化厲鬼",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "顛當",
+    "description": "西山狐修煉成精，能化人形，工於媚態，可模仿嫦娥容貌與西子病態，協助宗生與嫦娥相處。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形、模仿容貌；化人形、媚惑人心",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "顧氏",
+    "description": "典史之妻，少年而殞，死後化為鬼魂，因不貞被老嫗（其母）責罵，最終被老嫗擊斃。",
+    "gender": "female",
+    "category": "鬼",
+    "weapon": "杖",
+    "magic": "",
+    "ending": "被擊斃"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "香玉",
+    "description": "白牡丹花精，能化為人形，與書生相戀，因被藍氏掘移而萎悴，後憑弔時顯現紅衣女子形象。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形",
+    "ending": "死亡"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "鬼",
+    "description": "馬姓亡魂，因妻子忠貞節義，獲冥司允許暫歸陽間與妻同房並育有一子，後期限滿而永訣。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": "期限滿而永訣"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "鬼物",
+    "description": "自巨穴中攫取一人直上之異物，具利喙長爪，原文未明言其修煉成精，屬天地異變所生之怪異亡魂。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "自穴攫人、隨煙直上",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "魚妖",
+    "description": "海中高山實為大魚所化，其子隨大王上墓，化現儒服儒冠少年人形，言詞風雅。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形、化高山",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "鴨鬼",
+    "description": "夜靜時塘邊寂無一物，若聞鴨聲，人即病",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "黑人",
+    "description": "古戰場亡魂，能潛入水中，攀附舟身行走，現為黑色人形。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "潛水、攀舟",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "黑狐",
+    "description": "被莫三郎獵獲的黑狐，皮肉尚溫，被青鳳抱入懷中後三日甦醒，化為老翁，後舉家遷入生家同住。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "黿怪",
+    "description": "江中巨物，聞香輒出，能覆舟吞行人，為害已久，後被張老相公以鐵塊誘殺。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": "被殺"
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "龍",
+    "description": "沂水大雨時墮落的雙睛俱無之龍，奄有氣息，以尾擊地作聲",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "聊齋志異",
+    "name": "龍飛相公",
+    "description": "生前為文學士，死後成為城隍幕客，因憐憫冤鬼無辜，每三五日施水粥超拔亡魂，現為儒服儒巾之老翁形象，能決地海之水溺死他人。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "決地海之水",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "七個女怪",
+    "description": "盤絲洞中七位女妖，將唐僧吊在洞中，誘其至濯垢泉洗浴，企圖將其蒸食。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形、誘惑凡人",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "七個蜘蛛精",
+    "description": "盤絲洞中七個女子，吐絲繩困住孫悟空，後被土地神揭示本相為蜘蛛精。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "吐放絲繩",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "三個小妖",
+    "description": "老妖的部下，負責看守並用柳棍打行者，被行者用鐵棒打成肉餅。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "柳棍",
+    "magic": "",
+    "ending": "被打成肉餅"
+  },
+  {
+    "novel": "西遊記",
+    "name": "三個老妖",
+    "description": "青龍山玄英洞的大王及同類，假裝佛像哄騙官員，將唐僧攝入洞中欲用酥合香油煎吃。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "三怪",
+    "description": "與老魔、二怪並稱三魔，被孫行者誘戰後現出本相，最終被普賢菩薩收服。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "戟；兵器",
+    "magic": "駕雲",
+    "ending": "被收服"
+  },
+  {
+    "novel": "西遊記",
+    "name": "三魔",
+    "description": "聞二魔被捉而笑，與老魔商議送唐僧之事。",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "畫桿方天戟",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "九尾狐狸",
+    "description": "化為人形的老奶奶，被行者打死後拖出轎查看原形，是蓮花洞的大妖。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "九靈元聖",
+    "description": "九頭獅子，號為祖翁，前年下降竹節山，法力甚大，六獅皆拜為祖翁。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "九頭獅子",
+    "description": "九頭元聖，與黃獅精夥同來犯州城",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "九頭蟲",
+    "description": "碧波潭水怪，有九個頭，能展翅飛行，口如血盆，力大無窮，將豬八戒拖入水中並擲於龍宮地面。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "月牙鏟",
+    "magic": "變化身姿、展翅斜飛、九頭同時行動",
+    "ending": "存活"
+  },
+  {
+    "novel": "西遊記",
+    "name": "九頭駙馬",
+    "description": "九個頭顱十八眼，披掛上前與孫悟空交戰，後被豬八戒從背後擊中現出本像，形如黿鼉，毛羽鋪錦，九頭攢環。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "月牙鏟",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "二大王",
+    "description": "老魔之弟，被孫行者變化後裝入葫蘆中發課，已死。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "西遊記",
+    "name": "二怪",
+    "description": "藍旗手下出戰的妖怪，見了八戒即挺槍劈面刺來，後將八戒一鼻子捲住帶回洞府。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "槍；長槍；兵器",
+    "magic": "駕雲；昇空法",
+    "ending": "被收服"
+  },
+  {
+    "novel": "西遊記",
+    "name": "二魔",
+    "description": "與行者交戰三十回合不分勝負的魔頭，能使用緊繩咒和鬆繩咒控制幌金繩，並持有葫蘆、淨瓶及金圈子等寶貝。",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "七星劍；七星寶劍；七八寶劍；葫蘆；長槍",
+    "magic": "神通變化；芭蕉扇；緊繩咒、鬆繩咒；叫聲吸人；將人裝在葫蘆裡化為膿",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "伏狸",
+    "description": "老妖之孫，受命執鋒利器械，隨黃獅前往豹頭山界搜尋和尚。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "鋒利器械；鉞斧",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "伏狸獅",
+    "description": "獅精之一，被小行者扛翻，後被綑綁帶回城。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "伶俐蟲",
+    "description": "蓮花洞怪物的徒弟，自稱要隨師父去度人成仙，被孫行者詢問來處。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "倚海龍",
+    "description": "二魔的常隨伴當，與巴山虎一同被差遣去請老奶奶並帶幌金繩。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "假公主",
+    "description": "能化清風、現原形與行者鬥法，敗後化作金光遁入山洞的妖邪。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化清風、現原形、化作金光",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "假春嬌",
+    "description": "假扮春嬌的妖怪，能變出鈴兒、收走虱子臭蟲，後現本像並收去瞌睡蟲。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "拔毫毛變作鈴兒、收虱子臭蟲、現本像、收瞌睡蟲",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "先鋒",
+    "description": "老怪的手下，建議用假人頭哄騙孫悟空，並親自動手砍柳樹根做成假人頭。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "衠鋼刀斧",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "兕大王",
+    "description": "青毛青皮、筋攣硬如鋼的兇猛異獸，手持點鋼槍，自稱兕大王，與孫悟空交戰。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "點鋼槍",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "兕怪",
+    "description": "聞報大驚，扢迸迸鋼牙咬響，滴溜溜環眼睜圓，挺著長槍帶了寶貝走出門來潑口亂罵的異物。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "長槍",
+    "magic": "寶貝",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "兩個妖精",
+    "description": "在第十三層塔心裡坐著，面前擺設下飯、碗、壺，正在猜拳吃酒，被行者發現偷塔上寶貝。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "六耳獼猴",
+    "description": "與真悟空同像同音，善聆音能察理，知前後萬物皆明，後被如來識破本像並被孫大聖打死。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "鐵棒",
+    "magic": "搖身一變（變作蜜蜂兒）、知千里外之事、善聆音",
+    "ending": "死亡"
+  },
+  {
+    "novel": "西遊記",
+    "name": "凌空子",
+    "description": "檜樹修煉成精，能化人形與詩人談詩敘話。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "刁鑽",
+    "description": "被和尚搜去銀子牌兒後昏沉至醒，與二怪一同在洞府哭訴主公被燒之事。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "刁鑽古怪",
+    "description": "逃脫的五個獅精之一，原文稱其為怪。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "十八公",
+    "description": "松樹修煉成精，號勁節，能化人形與詩人談詩敘話。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "十六個小妖",
+    "description": "遵號令搶奪白馬行囊並擡轎子的妖怪群體",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "南山大王",
+    "description": "盤踞洞府數百年，吃人為生，被八戒與行者攻破洞府後率眾出戰，自稱拿住唐僧，最終在戰鬥中被大聖與八戒抵住並遭罵詆。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "鐵杵",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "古怪",
+    "description": "被和尚搜去銀子牌兒後昏沉至醒，與刁鑽一同在洞府哭訴主公被燒之事。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "古怪刁鑽兒",
+    "description": "逃脫的五個獅精之一，原文稱其為怪。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "國丈",
+    "description": "比丘國國丈，原為妖精，化作和尚模樣，因國主貪歡致其病染身，欲以兒童為藥引，後被孫悟空識破本相並擊退。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "蟠龍拐",
+    "magic": "變面皮、騰雲、化寒光",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "地裡鬼",
+    "description": "被金頭揭諦與六甲六丁神將捉獲，押解至玉華州，因知九靈元聖根由而被請來問話。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "多目怪",
+    "description": "道士本相，兩脅下放出千隻眼，有萬道金光，被孫悟空變作鯪鯉鱗鑽出後，被那婦女稱為百眼魔君。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "寶劍",
+    "magic": "兩脅下放出千隻眼，有萬道金光",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "大力鬼王",
+    "description": "受玉帝差遣，駕雲前往灌江口傳旨調兵，協助二郎真君收伏妖猴的鬼將。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "駕雲",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "大小妖精",
+    "description": "開城門並迎接唐僧的妖怪群體",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "大聖",
+    "description": "變作二郎神模樣進入灌江口廟宇，後現出本相與二郎神對戰的猴王。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "繡花針",
+    "magic": "賭變化、弄神通、隱身法、搖身一變",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "大蜈蚣精",
+    "description": "道士現原身後化為一條七尺長短的大蜈蚣，被毗藍婆用绣花針收伏。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "被收伏"
+  },
+  {
+    "novel": "西遊記",
+    "name": "大鵬金翅鵰",
+    "description": "原為金翅鳥王，因如來法力困住現出本相，被收服後皈依佛門，成為護法，最終隨眾返回寶剎。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "利爪",
+    "magic": "掄利爪、變做鮮紅的一塊血肉",
+    "ending": "皈依"
+  },
+  {
+    "novel": "西遊記",
+    "name": "大鵬魔王",
+    "description": "孫悟空結拜三哥，稱為混天大聖。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "大鵬鵰",
+    "description": "坐於青毛獅子怪右手下的老妖，生得金翅鯤頭、星睛豹眼，能振北圖南、摶風翮百鳥藏頭、舒利爪諸禽喪膽，雲程九萬。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "天蓬元帥",
+    "description": "原為天河天蓬元帥，因戲弄嫦娥被貶下凡，現化作野豬精在山洞作怪，向木吒與觀音認罪。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "釘鈀；九齒鈀",
+    "magic": "化人形；氣吐紅霞",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "奎木狼",
+    "description": "披香殿侍香玉女下凡所化之精怪，在寶象國欺騙國女並傷害唐僧，後被星員驚動上界受審。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "奔波兒灞",
+    "description": "鮎魚怪，萬聖龍王差來的小卒，頸內血淋淋被擒，供出九頭駙馬與萬聖龍王偷取舍利靈芝之事。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "女妖",
+    "description": "端坐於毒敵山琵琶洞花亭子上，周圍有彩衣女童侍奉，為該洞府之主。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "女妖精",
+    "description": "化為人形的女子，以千般嬌態、萬種風情誘惑唐僧，使其陷入進退兩難之境。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "女子",
+    "description": "化作村姑模樣，自稱丈夫在山北鋤田，實則為妖精，欲以飯食誘惑唐僧。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "鐵棒",
+    "magic": "化人形；能化人形、唿哨開門",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "女怪",
+    "description": "出房門迎接丫鬟報信，命令燒湯洗面梳妝，欲將御弟（唐僧）擡至後房，並舉三股叉罵潑猴野彘，與八戒、孫悟空交戰，鼻口噴煙冒火，能變出多隻手遮攔兵器，最後搬石塊壘疊前門。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "三股鋼叉；鋼叉；三股叉",
+    "magic": "口噴煙光、鼻中出火、口內生煙、多隻手；倒馬毒樁；現原身、噴出煙霧、使神通；噴煙冒火、弄法變出幾隻手",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "女童",
+    "description": "丹桂修煉成精，能化人形與詩人談詩敘話。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "女菩薩",
+    "description": "體似燕藏柳，聲如鶯囀林，手持青罐綠瓶，假裝齋僧以賺哄唐僧，實為白虎嶺妖精。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "好妖怪",
+    "description": "散紅光按雲頭落下，搖身一變作七歲頑童，赤條條被麻繩綑手足高吊松樹梢頭叫喊求救",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "散紅光、按雲頭、搖身一變",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "好妖精",
+    "description": "在山坡下按聳陰風，搖身一變化作白髮蒼髯、手持龍頭拐、口誦南無經的老公公，被八戒識破為禍根。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "龍頭拐",
+    "magic": "按聳陰風、搖身一變",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "如意仙",
+    "description": "牛魔王之弟，因聖僧誤飲子母河水而欲報仇，把守落胎泉，與孫悟空在聚仙庵交戰。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "如意鉤",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "如意真仙",
+    "description": "井邊擋路、勾腳阻水之妖仙，因牛魔王情分而護井，被孫悟空折斷如意鉤後戰戰兢兢。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "如意鉤",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "妖后",
+    "description": "被國丈帶出宮門的妖后，原文稱其為「怪女」，與國丈一同化作寒光逃離。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化寒光",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "妖王",
+    "description": "自稱小張，曾修長生術、趕赴龍華會、騰雲到佛堂，能捉霧拿風收水怪、擒龍伏虎鎮山場，撫民立塔，現與孫行者及太子交戰。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "槍刀；長槍；楮白槍；輕軟狼牙棒；宣花鉞斧；宣花斧",
+    "magic": "變化、三昧真火；化人形；變身（裝佛祖）、現妖身、收縮身形、變鐵棒為旛竿；捉霧拿風、收水怪、擒龍伏虎、閉三光、噴雲霧；變作大熟瓜",
+    "ending": "被收服"
+  },
+  {
+    "novel": "西遊記",
+    "name": "妖精",
+    "description": "紅光中現身的妖精，數年前聞知唐僧是金蟬子轉生，為吃其肉延壽而等候，見唐僧被徒弟圍護後誇讚其白面胖和尚模樣。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "青砂罐兒、綠磁瓶兒；鋼刀；兩口寶劍；碓嘴短棍；短棍",
+    "magic": "縱起雲頭；搖身一變；解屍法；化人形；變作一個假觀世音模樣；搖身一變，變作個紅桃兒；化人形、與悟空鬥法；駕雲；駕雲霧、變作人身、使法力辨真假；變身（一變十，以十變百，以百變千）、化道清風",
+    "ending": "死亡"
+  },
+  {
+    "novel": "西遊記",
+    "name": "妖邪",
+    "description": "將三藏蓋在石匣之下的怪物，身披金甲，頭戴金盔，口咬青嫩藻，手拿九瓣赤銅鎚，被八戒稱為潑怪物。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "九瓣赤銅鎚",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "妖魔",
+    "description": "流沙河界中跳出的醜惡怪物，青黑晦氣臉，赤腳筋軀，眼光閃爍如灶底燈，口角丫叉如屠家火缽，獠牙撐劍刃，紅髮亂蓬鬆，聲如雷吼。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "降妖杖",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "妖鼉",
+    "description": "河中之怪，被摩昂太子擊敗並擒拿，原文未明確交代其長期修煉成精，僅稱作妖鼉作怪王。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "鋼鞭",
+    "magic": "",
+    "ending": "被擒"
+  },
+  {
+    "novel": "西遊記",
+    "name": "孤直公",
+    "description": "柏樹修煉成精，能化人形與詩人談詩敘話。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "孽龍",
+    "description": "被三藏斥為潑魔的深澗之龍，因吞食馬匹與孫悟空鬥法，後變作水蛇逃入草科。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "翻江攪海的神通、變作水蛇",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "寅將軍",
+    "description": "老叟指認其為老虎精，自稱魔王，與熊山君、特處士一同吃掉了三藏的從者。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "將精細鬼",
+    "description": "被二魔喝起的小妖，負責執行差遣任務。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "小妖",
+    "description": "生得嘴臉兇惡，圓滴溜兩隻眼，紅剌媸一頭毛，糟鼻子，獠牙尖利，青臉泡浮，身穿淺黃衣，足踏莎蒲履，雄雄糾糾若兇神，急急忙忙如惡鬼。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "棍棒（行者所持）",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "小妖精",
+    "description": "老妖的部下，負責巡山探路，向大王報告孫行者與豬八戒的行蹤。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "小怪",
+    "description": "阿羅、揭諦等群體，被原文明確指稱為小怪，協助妖王圍捕並綁縛三藏。",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "小鑽風",
+    "description": "獅駝嶺洞府中的小妖，向孫悟空介紹三大王雲程萬里鵬的本事。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "小鼉",
+    "description": "強占水神之宅、倚勢行兇的逆怪，被表兄摩昂拿住後求見大聖，最終被帶去見家父發落。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "小鼉龍",
+    "description": "原為波中物，脫去原流變化為兇頑毒像的老怪，形似太歲貌如雷公，欲蒸熟唐僧肉以作長生不老藥。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "竹節鋼鞭",
+    "magic": "脫去原流變化",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "山牛精",
+    "description": "牛魔王部下，身披掛整齊，頭頂狐裘花帽，一臉昂毛，熱氣騰騰，手持鉞斧或大刀。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "鉞斧、大刀",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "山精樹鬼",
+    "description": "抹粉搽胭，展鋪蓋伏侍老魔，脫腳解衣。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "巴山虎",
+    "description": "二魔的常隨伴當，被差遣去請老奶奶並帶幌金繩。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "弼馬溫",
+    "description": "自稱齊天大聖的猴王，法力神通廣大，能戰敗太子，被稱為妖仙。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "神通廣大",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "怪王",
+    "description": "豹頭山虎口洞中的妖精，偷取三僧兵器後與豬八戒、孫悟空、沙僧戰鬥，力軟難抵時向沙僧喊話。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "四明鏟",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "拂雲叟",
+    "description": "竹竿修煉成精，能化人形與詩人談詩敘話。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "捲簾大將",
+    "description": "原為靈霄殿侍衛，因打碎玻璃盞被貶下界，化作怪物模樣，在弱水尋食，阻擋木吒與師父去路。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "降妖杖",
+    "magic": "翻波躍浪、吐霧噴風",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "摶象",
+    "description": "老妖之孫，受命執鋒利器械，隨黃獅前往豹頭山界搜尋和尚。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "鋒利器械；鋼槍",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "摶象獅",
+    "description": "獅精之一，被小行者拿住，後被綑綁帶回城。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "敖閏龍王玉龍三太子",
+    "description": "南海菩薩所召喚的龍馬化身，因腹中饑餒吃了唐僧的馬匹，被孫悟空鬥敗後閉門不出，後變作人形向菩薩禮拜。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "翻波跳浪、變作人形",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "斑斕猛虎",
+    "description": "被老妖射倒後帶回莊所，因公主言「前世赤繩曾繫足，今將老虎做媒人」而未殺，後在山中修練幾年煉體成精，專一迷人害人。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "煉體成精",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "斑衣鱖婆",
+    "description": "通天河水族中的斑衣鱖魚所化精怪，能化人形，向大王獻計捉唐僧。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化人形",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "月宮玉兔",
+    "description": "自稱住在蟾宮桂殿，因愛花下凡假扮嬋娟欲配唐僧，與孫悟空爭鬥的妖怪。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "搗藥杵",
+    "magic": "化人形、金光瑞氣",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "木吒",
+    "description": "原文描述其與觀音菩薩一同駕雲，撞見妖魔並舉釘鈀攻擊，但未明確交代其本質為妖魔鬼怪，僅依原文稱呼及情節作用列出。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "未明示",
+    "magic": "未明示",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "杏仙",
+    "description": "老杏樹修煉成精，能化人形與詩人談詩敘話。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "水怪",
+    "description": "在水底下與豬八戒、沙僧交戰的異物，形態異常，原文未明確交代其長期修煉成精。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "九齒釘鈀；銅鎚",
+    "magic": "鳳點頭、踏浪登波、捲簾、推波",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "水牛精",
+    "description": "牛魔王部下，身掛輕紗飛烈焰，四蹄花瑩，手持鉞斧或大刀。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "鉞斧、大刀",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "沙悟淨",
+    "description": "原為流沙河中吃人的怪物，受觀音菩薩點化後皈依佛門，姓沙，法名悟淨，成為取經人徒弟。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "九齒釘鈀",
+    "magic": "水性（能在水中行走，曾將骷髏掛在頭項下）",
+    "ending": "存活歸隱"
+  },
+  {
+    "novel": "西遊記",
+    "name": "流沙河妖怪",
+    "description": "從流沙河中鑽出的兇醜妖精，頭生紅燄髮，臉呈藍靛色，項下懸掛九個骷髏，手持寶杖，欲搶唐僧。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "寶杖",
+    "magic": "旋風",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "涇河龍王",
+    "description": "被唐太宗宣斬後頭顱落地，手提血淋淋首級向太宗索命，哭鬧不休的亡魂。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "血淋淋的首級",
+    "magic": "變作人相",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "混世潑牛王",
+    "description": "牛魔王，與孫悟空因芭蕉扇之爭在空中廝殺，被土地神稱為神通不小、法力無邊的敵手。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "雙刃青鋒",
+    "magic": "吐毫光",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "混世魔",
+    "description": "水簾洞洞主，身高三丈，腰廣十圍，頭戴烏金盔，身掛皂羅袍，下穿黑鐵甲，足踏花褶靴，手持一口刀，與悟空交手。",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "刀",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "混世魔王",
+    "description": "佔據花果山水簾洞，欺虐猴群，搶掠家火並捉走子姪的妖魔。",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "混世鳥魔",
+    "description": "水臟洞之主，被悟空稱為屢次欺負其兒孫的魔王，正與小妖對話，準備迎戰悟空。",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "灞波兒奔",
+    "description": "黑魚精，奔波兒灞的同伴，萬聖龍王差來的小卒，頸內血淋淋被擒，供出九頭駙馬與萬聖龍王偷取舍利靈芝之事。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "灶君",
+    "description": "外貌醜惡，形似沙僧，能化人形，是唐僧徒弟之一，負責挑擔。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "烏龜",
+    "description": "海中所出之怪物，身披金線彩甲與九宮八卦袍，能馱淨瓶，原文稱其為「興風作浪惡烏龜」，未提及修煉成精。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "熊山君",
+    "description": "一條黑漢，號稱山君，能攀折綠樹、善諭寒時，與特處士一同來救三藏。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "熊羆",
+    "description": "黑熊精的本名或稱號，化形為黑漢，與老和尚結為朋友。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "牛王",
+    "description": "原身為一隻大白牛，頭如峻嶺，眼若閃光，兩隻角似兩座鐵塔，牙排利刃，連頭至尾有千餘丈長短，自蹄至背有八百丈高下，能變化為白鶴、香獐、大豹、人熊等多種形態與行者鬥法。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "混鐵棍；兩把青鋒寶劍；釘鈀、寶劍；鐵棍；角；兩隻鐵角",
+    "magic": "駕祥雲；按下雲頭、變作清風；駕黃雲；化人形、力倦神疲；搖身一變；變化多端（變作白鶴、丹鳳、香獐、大豹、人熊等）；駕雲頭、搖身一變；變化、口吐黑氣、眼放金光、長出十數個頭",
+    "ending": "歸順佛家"
+  },
+  {
+    "novel": "西遊記",
+    "name": "牛聖嬰",
+    "description": "牛王之子，被孫悟空捉住欲食其肉，後經觀音勸化歸正，成為善財童子。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "被收服"
+  },
+  {
+    "novel": "西遊記",
+    "name": "牛頭夜叉",
+    "description": "側睡於石床上的妖魔，青靛臉、白獠牙、大口，鬢毛如胭脂染色，髭髯似荔枝排芽，鼻如鸚嘴，眼如曙星，拳頭似缽盂，腳如藍石，斜披淡黃袍帳，被描述為威風凜凜、神通浩浩的妖怪。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "一口刀",
+    "magic": "小妖排蟻陣、老怪坐蜂衙、月作三人壺酌酒、風生兩腋盞傾茶",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "牛頭怪",
+    "description": "簇擁在辟塵大王身邊的群妖，協助圍攻孫行者。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "牛頭精",
+    "description": "青龍山玄英洞中跑出的妖怪，鄧鄧呆呆地詢問來者身份，屬於牛頭化形的精怪。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "牛頭鬼",
+    "description": "幽冥界森羅殿下的鬼卒，被孫悟空打散後東躲西藏。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "牛頭鬼怪",
+    "description": "大小不一的牛頭形態異物，各執槍棒，隨三大王出戰。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "槍棒",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "牛魔王",
+    "description": "鐵扇公主之夫，號稱魔王，被描述為頭戴水磨銀亮熟鐵盔、身穿絨穿錦繡黃金甲、足踏捲尖粉底麂皮靴，口若血盆、齒排銅板，吼聲震山神、行動威風惡鬼慌，西方大力號魔王。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "火尖槍；混鐵棍；寶劍",
+    "magic": "身法、神通、吐霧、噴雲；七十二變",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "特處士",
+    "description": "頭戴嵯峨雙角冠，身穿青衣，蹄步遲滯，原為牛魔王之兄，自稱處士，與熊山君、魔王共謀吃人。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "犀牛成精",
+    "description": "在青龍山玄英洞修行的千年犀牛精，被行者稱為「偷油的賊怪」，率眾小妖阻擋孫悟空。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "犀牛精",
+    "description": "因有天文之象累年修悟成真，能飛雲步霧，極愛乾淨，常嫌自己影身欲下水洗浴，名色眾多（兕犀、雄犀、牯犀、斑犀、胡冒犀、墮羅犀、通天花文犀），行於江海之中能開水道，自稱大王。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "飛雲步霧",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "狐阿七",
+    "description": "狐狸精，被八戒用九齒鈀築死，九點鮮紅往外冒，一靈真性赴前程。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "西遊記",
+    "name": "狐阿七大王",
+    "description": "老魔之母之弟，率兵卒來助，被稱為「老舅爺」",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "狻猊",
+    "description": "老妖之孫，受命執鋒利器械，隨黃獅前往豹頭山界搜尋和尚。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "鋒利器械",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "狻猊精",
+    "description": "參與圍戰的獅子精之一，使悶棍。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "悶棍",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "狼頭妖怪",
+    "description": "山後出現的兩個狼頭怪物，正討論大王得美人及兵器之事，準備開慶釘鈀會。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "猱獅",
+    "description": "老妖之孫，受命執鋒利器械，隨黃獅前往豹頭山界搜尋和尚。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "鋒利器械",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "猱獅精",
+    "description": "與雪獅精一同出戰的獅子精，使鐵蒺藜。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "鐵蒺藜",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "猴精",
+    "description": "水簾洞中與群猴飲酒作樂、模樣與大聖無異的行者，被沙僧打敗後被菩薩指認為假行者。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "無；金箍鐵棒",
+    "magic": "化人形；觔斗雲",
+    "ending": "死亡"
+  },
+  {
+    "novel": "西遊記",
+    "name": "獅㾩王",
+    "description": "孫悟空結拜四哥，稱為移山大聖。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "獅子怪",
+    "description": "被菩薩收服並帶回五臺山的獅子精，曾將孫悟空困於御水河中三日，後被菩薩以蓮花罩定帶走。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": "被收服"
+  },
+  {
+    "novel": "西遊記",
+    "name": "獅狔王",
+    "description": "七十二洞妖王之一，自稱移山大聖，與六弟兄共賀孫悟空得勝。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "獨角鬼王",
+    "description": "被眾天神捉拿的鬼王，率領七十二洞妖怪與大聖交戰，後被擒。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": "被捉拿"
+  },
+  {
+    "novel": "西遊記",
+    "name": "獼猴王",
+    "description": "七十二洞妖王之一，自稱通風大聖，與六弟兄共賀孫悟空得勝。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "玉兔",
+    "description": "廣寒宮搗玄霜仙藥之兔，私自偷開玉關金鎖走出宮門，化為人形欲誘取唐僧元陽，後被太陰星君認出本質。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "搗藥杵",
+    "magic": "化清風、化金光",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "玉兔兒",
+    "description": "蟾宮素娥因思凡下界投胎為天竺國王之公主，後被玉兔兒打了一掌懷仇，私走出宮欲破唐僧元陽，最終被太陰君收服。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "被收服"
+  },
+  {
+    "novel": "西遊記",
+    "name": "玉面公主",
+    "description": "牛魔王之妻，化為人形的女子，因被孫悟空責罵而驚慌逃入摩雲洞。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "玉面狸精",
+    "description": "牛魔王之妻，被八戒一鈀築死，原形為玉面狸。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "鈀",
+    "magic": "",
+    "ending": "被築死"
+  },
+  {
+    "novel": "西遊記",
+    "name": "白澤",
+    "description": "老妖之孫，受命執鋒利器械，隨黃獅前往豹頭山界搜尋和尚。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "鋒利器械",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "白澤精",
+    "description": "參與圍戰的獅子精之一，使銅鎚。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "銅鎚",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "白花蛇",
+    "description": "白衣秀士本相，乃一條白花蛇成精，被行者打死。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "西遊記",
+    "name": "白花蛇怪",
+    "description": "白衣秀士本相，被行者一棒打死後拖回查看，確認為一條白花蛇所化之怪。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "金箍棒",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "西遊記",
+    "name": "白面狐狸",
+    "description": "比丘城昏君寵愛的傾城美人，實為修煉成精的白面狐狸，能化人形並施展寒光遁術，最終被八戒打死後由壽星收為鹿精之女。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化道寒光",
+    "ending": "被收服"
+  },
+  {
+    "novel": "西遊記",
+    "name": "白馬",
+    "description": "西海小龍王因犯天條鋸角退鱗所化，馱唐僧往西天取經，後為救師父顯化真身並化身宮娥戲弄妖魔。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "逼水法",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "白骨夫人",
+    "description": "脊梁上有字，由白骨變化而成的精怪，被孫悟空打死後化為人形模樣。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "變化",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "白鹿",
+    "description": "原為南極老人星的腳力，修煉成精化作妖怪，被行者與八戒追趕，後現出本相並被主人救回。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "化道寒光、變化顏",
+    "ending": "被收服"
+  },
+  {
+    "novel": "西遊記",
+    "name": "盤絲洞七個女怪",
+    "description": "盤絲洞中修煉成精的七個女妖，能化人形，在濯垢泉洗澡並下毒害唐僧等人。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "原文未明示具體兵器",
+    "magic": "下毒、化人形",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "真仙",
+    "description": "為保護侄兒（三藏）而與大聖交戰的妖怪，自稱泉水為自家之井，並提及與大聖有仇。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "如意鉤",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "真君",
+    "description": "二郎神，駕雲趕至灌江口與大聖對戰。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "三尖兩刃神鋒",
+    "magic": "賭變化、弄神通",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "眾怪",
+    "description": "與侍婢一同鋪排果品、整頓桌椅的妖怪。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "精細鬼",
+    "description": "蓮花洞怪物的徒弟，自稱要隨師父去度人成仙，被孫行者詢問來處。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "紅孩兒",
+    "description": "面如傅粉、唇若塗朱，鬢挽青雲、眉分新月，身穿巧繡盤龍鳳錦繡戰裙，赤腳，掄丈八長火尖槍，祥光護體，聲若春雷，自稱怪王，實為牛魔王與鐵扇公主之子，修煉成精的紅孩兒。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "丈八長的火尖槍；火尖槍",
+    "magic": "弄風兒、攝人、祥光護體；噴出火來、口眼中赤焰飛騰、三昧真火",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "紅鱗大蟒",
+    "description": "七絕山稀柿衕中的異物，現本像為一條紅鱗大蟒，眼射曉星，鼻噴朝霧，頭戴肉角，牙如鋼劍，爪似金鉤。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "槍",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "羅剎",
+    "description": "翠雲山前與孫悟空相鬥的婦人，為子懷恨，手持霜刃青鋒與悟空交戰，後用芭蕉扇將悟空搧走。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "兩口青鋒寶劍；霜刃青鋒",
+    "magic": "芭蕉扇；變化無窮，可扇滅八萬里火焰",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "羅剎女",
+    "description": "鐵扇公主，手持芭蕉扇，能搧出大風，後被孫悟空變作蟭蟟蟲鑽入腹中，受其折磨而痛苦叫苦。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "扇子；芭蕉扇",
+    "magic": "搧風",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "群妖",
+    "description": "賽太歲麾下的侍從妖怪，負責鋪排果品、調開桌椅及歌舞侍奉。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "老妖",
+    "description": "化為人形的大王，見唐僧貌堂堂而心生貪念，欲將其收服，並能變出紅鬚血髮、眼睛迸裂的兇惡模樣以狐假虎威。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "三股鋼叉；寶刀",
+    "magic": "變化法兒；呼風、定風樁；變出紅鬚倒豎、血髮朝天、眼睛迸裂的兇惡模樣；搖身一變；變化人形、騰雲駕霧",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "老妖精",
+    "description": "在樓下睡覺被響聲驚醒，喚醒大小妖並傳令謹慎，後率眾追趕唐僧一行人。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "老妖魔",
+    "description": "能化人形、法力高強，一手持狼牙棒抵禦天兵，另一手拋出搭包將孫大聖與眾神裝入，並綑綁唐僧及眾神，後排筵飲酒。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "狼牙棒",
+    "magic": "搭包裝人、遁身法（孫大聖所用，非老妖魔直接施展，但老妖魔展現了裝人與控制能力）",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "老孫",
+    "description": "自稱歷代馳名第一妖，師承老仙長，得傳大品天仙訣，後大鬧天宮、五行山壓五百載，最終皈正西方。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "金箍棒",
+    "magic": "大品天仙訣、返老還童、變化、硬賭、不怕雷打火燒、老君爐裡煉不死",
+    "ending": "皈正西方"
+  },
+  {
+    "novel": "西遊記",
+    "name": "老怪",
+    "description": "被豬八戒和孫悟空稱呼為大王，因分瓣計策惹禍，命小妖開門應對，後命先鋒砍柳樹做人頭假扮唐僧以騙走孫悟空。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "鋼刀；丈二長的點鋼槍；蟠龍拐；鐵杵；五爪鋼鉤",
+    "magic": "一陣風徑攝去；駕黑雲、張口吞人",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "老魔",
+    "description": "曾佔據山頭、搜走淨瓶的妖怪，手下有群精，被孫大聖擊敗後逃回洞中，見屍橫滿地而悲哭，最終在洞中斜倚石案、扇子插肩後昏睡。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "大鋼刀；七星劍、芭蕉扇；寶劍；槍；鋼刀；刀；大捍刀；兵器",
+    "magic": "將人裝在葫蘆裡化為膿；騰雲駕霧；呼喚小妖、芭蕉扇搧出五行靈光火；縱風雲；圈子；分身法（砍一刀變兩個人）；現原身、張大口吞人；變小、化人形；駕雲",
+    "ending": "被收服"
+  },
+  {
+    "novel": "西遊記",
+    "name": "老魔頭",
+    "description": "護衛真僧的妖魔之一，與大聖兄弟三人爭持，後追殺八戒並將其擒獲綑綁。",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "鋼刀",
+    "magic": "昇空法",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "老鱖婆",
+    "description": "鱖魚成精，為妖邪之妹，建議暫緩食用唐僧以避徒弟尋仇。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "老黿",
+    "description": "方頭神物，多年粉蓋癩頭黿，自歷代祖傳居住水底，因省悟本根養成靈氣在此修行，被九年前海嘯波翻的妖邪奪去巢穴，現欲送師徒過河報恩。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "老龍",
+    "description": "與九頭蟲並一家子，領龍子龍孫攻取八戒，被孫行者一棒打得頭稀爛、屍飄浪上。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "槍刀",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "西遊記",
+    "name": "老龍精",
+    "description": "坐在牛魔王面前，見孫大聖上廳堂便命龍子龍孫將其拿下，並審問其來歷。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "聖嬰大王",
+    "description": "自稱聖嬰大王的妖精，能化人形，誤認菩薩為孫行者請來的救兵，後發現被騙，冷笑並坐上寶蓮臺。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "長槍",
+    "magic": "化人形、學菩薩盤手盤腳坐蓮臺",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "艾葉花皮豹子精",
+    "description": "被三位羅漢徒弟打死的豹子精，曾綁架樵子與長老，後被燒死。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "鈀",
+    "magic": "變人",
+    "ending": "被燒死"
+  },
+  {
+    "novel": "西遊記",
+    "name": "花鞋",
+    "description": "脫下左腳花鞋吹氣變身，化為人形與行者鬥法，後被一棍打落原形，是無底洞的妖精。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "兩口劍",
+    "magic": "吹口仙氣、念咒語、變身、化陣清風",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "萬聖龍王",
+    "description": "碧波潭之主，正與九頭駙馬飲酒，聞訊後被孫大聖威脅要攪淨潭水。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "落井傷生的冤屈之鬼",
+    "description": "被推入井中淹死的國王，死後三年化作冤魂，因神通廣大且勾結陰陽官吏，無法在陰司伸冤，故來陽間向唐僧訴苦。",
+    "gender": "male",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "搖身一變（變作國王模樣）、勾結陰陽官吏（都城隍、海龍王、東嶽、十代閻羅）",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "虎先鋒",
+    "description": "黃風洞頭目之一，被黃風怪喚去巡山，因未能捉到唐僧而被責備，後主動請纓率領五十名小妖出戰孫行者。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "赤銅刀",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "蛟精",
+    "description": "在牛魔王左右侍坐，共飲宴會。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "蛟魔王",
+    "description": "七十二洞妖王之一，自稱覆海大聖，與六弟兄共賀孫悟空得勝。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "蜘蛛精",
+    "description": "黃花觀內被拖出的七個蜘蛛，身軀足有巴斗大小，被行者變出的小行者按住，求饒命並要求放回師父師弟，最終被行者盡情打爛。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "西遊記",
+    "name": "蝎子精",
+    "description": "現出本相為琵琶來大小的一個蝎子，被昴宿星官叫聲後渾身酥軟而死。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "叉",
+    "magic": "無",
+    "ending": "死"
+  },
+  {
+    "novel": "西遊記",
+    "name": "蟾宮玉兔",
+    "description": "假合真形變作天竺國國王公主模樣，有心要破元陽，被太陰星收去。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "假合真形，變作公主模樣",
+    "ending": "被太陰星收去"
+  },
+  {
+    "novel": "西遊記",
+    "name": "行者",
+    "description": "能變身、使隱身法、解鎖門，厲聲叫喚賽太歲。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "金箍棒",
+    "magic": "隱身法、解鎖之法",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "豬八戒",
+    "description": "原為天蓬元帥，因調戲嫦娥被貶，後錯投母豬胎，化為人形，自稱怪物，占據福陵山雲棧洞吃人度日，後受菩薩點化願隨唐僧取經。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "會變嘴臉",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "豬剛鬣",
+    "description": "原是天蓬元帥臨凡，錯投胎為野豬模樣，性靈尚存，化狂風逃回雲棧洞，取出九齒釘鈀與行者戰了一夜，後敗陣閉門不出。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "九齒的釘鈀；九齒釘鈀",
+    "magic": "天罡數的變化；化狂風、化火光",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "豬魈",
+    "description": "外貌醜惡，形似豬，能化人形，是唐僧徒弟之一，因貪吃聞「齋」字即醒。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "賽太歲",
+    "description": "金聖宮娘娘的丈夫，妖王，被孫悟空擊敗先鋒後與娘娘對飲，後被孫悟空假扮春嬌欺騙。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "響一聲攝將去了",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "赤身鬼",
+    "description": "丹楓修煉成精，能化人形與詩人談詩敘話。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "赤身鬼使",
+    "description": "在杏仙洞中協助杏仙、孤直公等樹木精靈，試圖以強硬態度逼迫唐僧就範的鬼差，自稱是杏仙的姐姐（或相關親屬），表現出暴躁如雷的性情。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "辟塵",
+    "description": "三隻犀牛之一，頭角極能分水，與同伴被孫行者及二星官追趕至海，後被老龍王領兵圍住。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "頭角分水",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "辟塵兒",
+    "description": "玄英洞中的小妖，聽聞孫悟空來襲後向大王報信。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "辟塵大王",
+    "description": "青龍山玄英洞三怪之一，原為犀牛所化之精，現呈牛頭鬼形，與同伴偷油並假變佛像哄騙官員，後將唐僧攝去。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "扢撻藤；藤棍",
+    "magic": "假變佛像",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "辟寒",
+    "description": "三隻犀牛之一，頭角極能分水，與同伴被孫行者及二星官追趕至海，後與龍王兵馬交戰。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "頭角分水",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "辟寒大王",
+    "description": "青龍山玄英洞三怪之首，原為犀牛所化之精，現呈牛頭鬼形，與同伴偷油並假變佛像哄騙官員，後將唐僧攝去。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "扢撻藤；鉞斧",
+    "magic": "假變佛像",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "辟暑",
+    "description": "三隻犀牛之一，頭角極能分水，與同伴被孫行者及二星官追趕至海，後與龍王兵馬交戰。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "頭角分水",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "辟暑大王",
+    "description": "青龍山玄英洞三怪之一，原為犀牛所化之精，現呈牛頭鬼形，與同伴偷油並假變佛像哄騙官員，後將唐僧攝去。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "大刀",
+    "magic": "假變佛像",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "辟水金睛獸",
+    "description": "牛王所騎乘的異獸，能半雲半霧飛行，被拴在亂石山碧波潭的牌樓下。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "辟水、半雲半霧",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "道士",
+    "description": "黃花觀中的道士，稱蜘蛛精為妹妹，欲吃唐僧，見師妹被打死後發狠舉劍迎戰行者，最終在戰鬥中敗亡（原文暗示「都為唐朝三藏，先教七女嗚呼」及後續情節，此處依原文「妖精掄寶劍...大展神通」及結局推斷其為妖類且戰死）。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "寶劍",
+    "magic": "兩脅下有一千隻眼，眼中迸放金光，施放金光黃霧困人",
+    "ending": "死亡"
+  },
+  {
+    "novel": "西遊記",
+    "name": "那妖",
+    "description": "與孫悟空比試拳法，力大如鐵鎚，後被群妖護衛，最終因孫悟空變出小猴纏住而慌亂逃陣。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "拳",
+    "magic": "",
+    "ending": "逃陣"
+  },
+  {
+    "novel": "西遊記",
+    "name": "那妖怪",
+    "description": "能施展狂風陣法，將天地吹亂、乾坤險炸崩開，並噴出黃風遮蔽孫悟空雙眼，使孫大聖敗退；風定後不見兵戈，未見其真身或明確修煉成精之跡象，屬山林異物之類。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "使出這陣狂風、劈臉噴了一口黃風",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "那妖精",
+    "description": "妖王，能化人形，坐於刀尖之上，手持長槍，因有眼無珠不識菩薩法力而遭降伏，最終願入法門受戒。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "長槍",
+    "magic": "縱紅光；坐於刀尖之上",
+    "ending": "願入法門受戒"
+  },
+  {
+    "novel": "西遊記",
+    "name": "那妖邪",
+    "description": "水府妖怪，能弄神通破冰凍，捉住唐僧並欲將其烹食以延壽長生。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "弄個神通，滑喇的迸開冰凍",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "那妖魔",
+    "description": "將百花羞公主攝入洞中為妻，並欲蒸食唐僧及其徒弟的妖怪。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "一陣狂風",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "那怪",
+    "description": "綁在大樹上的女子，上半截使葛滕綁在樹上，下半截埋在土裡，桃腮垂淚，有沉魚落雁之容；星眼含悲，有閉月羞花之貌，實為妖怪而非凡人。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "九齒釘鈀；鈀；釘鈀；鋼刀；九齒鈀；藍靛手；滿堂紅；七星劍；火尖槍；長槍；圈子；棒；鐵杵",
+    "magic": "朝天發誓、點火燒屋；縱雲頭、顯神通；移山倒海；念咒噴火、鼻子噴出濃煙、五輛車子上火光湧出；天罡刀（被菩薩使用）、金箍（被菩薩使用）；化一陣狂風；呼風喚雨、攪海翻江、降雪、結冰；毫毛變小猴、收為本相；展開翅，旋繞飛騰；搭包；臍孔中骨都都冒出絲繩，瞞天搭了個大絲篷，放出絆腳索；順風",
+    "ending": "逃脫"
+  },
+  {
+    "novel": "西遊記",
+    "name": "那怪物",
+    "description": "身穿金甲金盔，腰纏寶帶，眼如明星，牙似鋸齒，足下煙霞，身邊霧靄，行時陰風，立處煞氣，模樣似捲簾扶駕將或鎮寺大門神，攔住廟門詢問祭祀之事。",
+    "gender": "female",
+    "category": "怪",
+    "weapon": "火尖槍；圈子",
+    "magic": "假變人形（化元神脫真兒）；現本相、伸開簸箕大手、咬人；身法",
+    "ending": "逃陣"
+  },
+  {
+    "novel": "西遊記",
+    "name": "那怪精",
+    "description": "背負唐僧欲將其送出洞外以換取性命，後被孫悟空變作棗核釘撐住上腭並擊打。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "一縱雲光",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "那魔",
+    "description": "刁難唐僧、變作唐僧模樣混入朝堂的文武叢中，與孫悟空交戰的妖魔。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "寶刀",
+    "magic": "搖身一變",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "那魔王",
+    "description": "與孫悟空對戰的魔王，自稱「潑魔」，使長槍，戰經三個時辰後虛幌一槍逃命，帥群妖入洞。",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "鈀；長槍",
+    "magic": "騰雲霧",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "那魔頭",
+    "description": "能擔山壓頂、駕長風追趕唐僧的兇猛妖魔，與二魔共居蓮花洞。",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "",
+    "magic": "擔山法、攝法",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "野潑魔",
+    "description": "阻攔唐僧取經的妖魔，與孫悟空比試神通，擁有能裝人的紫金紅葫蘆。",
+    "gender": "unknown",
+    "category": "魔",
+    "weapon": "",
+    "magic": "葫蘆裝人",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "金山生成的惡怪",
+    "description": "居住在金山洞中，擁有能套人的圈子寶物，與托塔天王交戰以阻擋其救唐僧的妖魔。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "長槍",
+    "magic": "圈子（善能套人的物件）",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "金毛犼",
+    "description": "觀音菩薩跨下的孽畜，因牧童盹睡失於防守，咬斷鐵索走來，欺君騙后，敗俗傷風，與朱紫國王生災。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": "被收服"
+  },
+  {
+    "novel": "西遊記",
+    "name": "金毛獅怪",
+    "description": "九頭獅子精，統領眾妖，因孫悟空變出百十個小行者圍裹而失其二獅，後被城內校尉綁送唐僧抵換八戒。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "金睛藍面青髮魔王",
+    "description": "閃出擒住百花羞公主，駕祥光帶至半野山中，後被百花羞稱為其夫，霸占為妻。",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "",
+    "magic": "駕祥光",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "金聖娘娘",
+    "description": "朱紫國前朝王后，因被太師陷害而遭囚禁，化為人形居住於宮中，思念君王，身邊侍立妖狐妖鹿。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "金角大王",
+    "description": "平頂山蓮花洞中的妖怪，與銀角大王為兄弟，欲捉拿唐僧吃肉延壽長生。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "煉龍與虎，配雌與雄",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "金魚",
+    "description": "南海菩薩蓮花池裡養大的金魚，每日聽經修成手段，化為精怪，持有兵器。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "九瓣銅鎚",
+    "magic": "運鍊菡萏成兵",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "金鼻白毛老鼠精",
+    "description": "三百年前成怪，偷食如來香花寶燭，後拜哪吒為兄，在下方供設牌位侍奉香火，後又成精陷害唐僧，被孫行者搜尋巢穴並告御狀，改名半截觀音、地湧夫人。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "銀角大王",
+    "description": "被孫大聖用葫蘆裝入的妖魔，自稱「魔頭」，與大聖辯論葫蘆雌雄後被收服。",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "",
+    "magic": "",
+    "ending": "被收服"
+  },
+  {
+    "novel": "西遊記",
+    "name": "鐵扇公主",
+    "description": "積雷山摩雲洞女菩薩，牛魔王之妻，容貌美麗，因丈夫被請而大怒。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "鐵背蒼狼怪",
+    "description": "南山大王部下先鋒，無變化之能，被孫悟空一棒打倒後現出本相。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "阿七大王",
+    "description": "平頂山洞妖兵頭領，因姐姐被孫行者打死而率兵助陣，生有玉面長髯、鋼眉刀耳，頭戴金煉盔，身穿鎖子甲。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "方天戟",
+    "magic": "縱風雲",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "雪獅",
+    "description": "老妖之孫，受命執鋒利器械，隨黃獅前往豹頭山界搜尋和尚。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "鋒利器械",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "雪獅精",
+    "description": "與猱獅精一同出戰的獅子精，使三楞簡。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "三楞簡",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "雲程萬里鵬",
+    "description": "三大王，非凡間怪物，能摶風運海、振北圖南，隨身持有陰陽二氣瓶可將人化為漿水。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "陰陽二氣瓶",
+    "magic": "摶風運海、振北圖南、將人裝入瓶中化為漿水",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "靈感大王",
+    "description": "專在陳家莊要吃童男童女的妖怪，能弄玄虛、變作一秤金，並製造冷風大雪凍結堅冰。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "兵器未明（曾誤中八戒之傷，後欲交敵三合）",
+    "magic": "弄玄虛、變作一秤金、弄冷風、下大雪、凍結堅冰、攝人",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "青毛獅子",
+    "description": "魔王原身，眼似琉璃盞，頭若煉炒缸，渾身三伏靛，四爪九秋霜，搭拉兩個耳，一尾掃帚長，青毛生銳氣，紅眼放金光，匾牙排玉板，圓鬚挺硬槍。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "青毛獅子怪",
+    "description": "高坐於三層門中間的老妖，生得鑿牙鋸齒、圓頭方面、聲吼若雷、眼光如電、仰鼻朝天、赤眉飄焰，百獸見之心慌，群魔見之膽戰。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "青臉兒",
+    "description": "逃脫的五個獅精之一，原文稱其為怪。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "青臉兒怪",
+    "description": "青臉異物，緊挨九頭獅子，執寶幢",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "錦鏽團花寶幢",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "青臉獠牙、紅鬚赤身鬼使",
+    "description": "荊棘嶺土地神使，青臉獠牙、紅鬚赤身，頭頂麵餅，負責引導長老至煙霞石屋。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "馬面鬼",
+    "description": "幽冥界森羅殿下的鬼卒，被孫悟空打散後南奔北跑。",
+    "gender": "unknown",
+    "category": "鬼",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "馱公主的老虎",
+    "description": "十三年前馱走公主的猛虎，修煉成精，能化人形並冒充取經的唐僧在朝中哄騙國王，被駙馬識破本相。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "黑眼定身法",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "魔王",
+    "description": "兩界山附近的妖魔王，自稱收孫悟空為大徒弟，盤問唐僧四眾，被孫行者稱為「怪物」，並與孫悟空對峙。",
+    "gender": "male",
+    "category": "魔",
+    "weapon": "板大的鋼刀；寶刀；槍；三柄長槍；圈子；長槍；鐵杵",
+    "magic": "定身法；假變君王；三昧真火；口噴紫氣、袖中取出圈子；變作三頭六臂、拋圈子套物；毫毛變小猴、收為本相；變身、法天象地、抵觸",
+    "ending": "被砍為兩段"
+  },
+  {
+    "novel": "西遊記",
+    "name": "魔頭",
+    "description": "盤踞洞府的老魔頭，自稱母親，欲蒸食唐僧肉延壽，後被孫行者打殺奶奶一事驚嚇魂飛魄散，最終命令手下送還唐僧等人。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "七星寶劍；七星劍",
+    "magic": "攝來和尚；點化樓房",
+    "ending": "逃脫"
+  },
+  {
+    "novel": "西遊記",
+    "name": "鮎魚怪",
+    "description": "萬聖老龍偷取塔上寶貝後的小妖，被孫悟空與八戒捉拿，供出同夥名字。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "鮎魚精",
+    "description": "被孫大聖變作戒刀割去下唇，拋入水中，受命去報萬聖龍王。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "鱖婆",
+    "description": "通天河中與妖怪結盟，能變化人形、善於降雪結冰以誘騙唐僧渡河。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "變化人形、降雪、結冰",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "鵬魔王",
+    "description": "七十二洞妖王之一，自稱混天大聖，與六弟兄共賀孫悟空得勝。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黃牙老象",
+    "description": "坐於青毛獅子怪左手下的老妖，生得鳳目金睛、黃牙粗腿、長鼻銀毛、圓額皺眉、玉面似牛頭惡鬼，藏齒修身多年。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黃牛精",
+    "description": "牛魔王部下，威雄聲吼如雷，獠牙尖利，肩上橫擔扢撻藤。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "扢撻藤",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黃獅",
+    "description": "金毛獅子成精，稱九靈元聖為祖翁，居住在虎口洞，能捉豬羊並與小妖頑耍。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "縱狂風",
+    "ending": "死亡"
+  },
+  {
+    "novel": "西遊記",
+    "name": "黃獅精",
+    "description": "佔據洞府、有眷族的山林妖精，被八戒罵為「賊怪」，與八戒有深仇。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "鐵蒺藜",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黃眉童兒",
+    "description": "極樂場中司磬童兒，拐出寶貝假佛成精，將四大將與太子裝入搭包，行者悵望悲啼時出現。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "搭包（能將人裝入）、假佛成精",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黃眉老佛",
+    "description": "形似獸不如獸，相貌非人卻似人，自稱因修行得正果，假裝佛祖侵占小西天，虛設小雷音寺誘惑唐僧師徒。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "狼牙棒",
+    "magic": "隨心變化功",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黃眉老妖",
+    "description": "頭蓬著，勒扁薄金箍，光眼簇兩道黃眉豎，懸膽鼻，四方口牙齒尖利，穿叩結連環鎧，勒生絲攢穗絛。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "短軟狼牙棒",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黃袍妖精",
+    "description": "公主的丈夫，與公主結為夫妻十三年，育有兩個孩子，被豬八戒和沙僧抓回寶象國。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黃袍怪",
+    "description": "碗子山波月洞之主，被百花羞公主書信稱為黃袍怪，為其夫並霸占為妻十三載，產下兩妖兒。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黃袍老怪",
+    "description": "碗子山波月洞大王，青臉紅鬚赤髮，身穿黃金鎧甲，手持追魂取命刀，自稱黃袍，欲擒八戒沙僧。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "追魂取命刀",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黃袍郎",
+    "description": "被公主稱為「渾家」的妖王，居住在波月洞，能按落雲頭，手持鋼刀，因公主訴說夢中金甲神人索願而放走唐僧。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "鋼刀",
+    "magic": "按落雲頭",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黃風大王部下的前路先鋒",
+    "description": "虎身剝皮，赤身露體，有金眼鋼牙，自稱黃風大王部屬，欲抓凡夫做案酒。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "赤銅刀",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黃風怪",
+    "description": "黃風洞妖王，與大聖鬥經三十回合不分勝敗，後施法吹出陣陣黃風，致使天地變色、山河搖動，連神仙洞府亦受其害。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "鋼叉",
+    "magic": "呼一口氣吹出黃風，陣勢可穿林折嶺、播土揚塵，令天地變色、神仙難尋；神風",
+    "ending": "被帶去見如來"
+  },
+  {
+    "novel": "西遊記",
+    "name": "黑大王",
+    "description": "修成人道，常來寺裡與和尚講經，後與小妖勾結欲騙袈裟，被行者鬥個手平後逃回洞府閉門不出。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "黑纓槍",
+    "magic": "綽長槍、噴彩霧、吐毫光；修成人道、養神服氣之術",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黑水河神",
+    "description": "黑水河中因天地異變所生之異物，居於衡陽峪黑水河神府，欲將唐僧八戒蒸熟暖壽，形態異常且未明確交代長期修煉成精。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "鋼鞭",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黑漢",
+    "description": "黑風洞大王，因孫行者打死小校並變化成金池長老騙取佛衣而發怒，與孫悟空在山頭雲外鬥法不分勝敗，後因天色已晚暫且收手。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "槍",
+    "magic": "吐霧噴風，飛砂走石",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黑熊怪",
+    "description": "黑風洞妖王，因偷取唐僧袈裟被觀音菩薩收服，後皈依佛門，執長槍跟隨左右做守山大神。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "長槍",
+    "magic": "頭疼（被箍兒所制）、現本相、化人形",
+    "ending": "被收服"
+  },
+  {
+    "novel": "西遊記",
+    "name": "黑臉短毛長喙大耳妖精",
+    "description": "生得醜陋，黑臉短毛，長喙大耳，穿青藍梭布直裰，繫花布手巾，化作女子模樣誘惑行者。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "搖身一變化人形",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黑風王",
+    "description": "黑風山黑風洞之主，生得兇險，頭戴碗子鐵盔，身穿烏金鎧甲與皂羅袍，手持黑纓槍，被行者稱為山中黑漢。",
+    "gender": "male",
+    "category": "怪",
+    "weapon": "黑纓槍",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黑魚怪",
+    "description": "被孫大聖變作戒刀割去耳朵，拋入水中，受命去報萬聖龍王。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "黑魚精",
+    "description": "萬聖老龍偷取塔上寶貝後的小妖，被孫悟空與八戒捉拿，供出同夥名字。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "鐵棒",
+    "magic": "避水訣",
+    "ending": "死亡"
+  },
+  {
+    "novel": "西遊記",
+    "name": "鼉",
+    "description": "盤踞水府、自稱與太子有姑表親緣的鱷魚精，欲蒸食唐僧師徒。",
+    "gender": "unknown",
+    "category": "妖",
+    "weapon": "鋼鞭",
+    "magic": "帥出河兵",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "鼉龍",
+    "description": "黑水河龍王第九子，居黑水河養性修真，因年幼無知不遵教誨，衝撞大聖作怪。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "披掛鋼鞭",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "鼠精",
+    "description": "月貌花容，金作鼻雪鋪毛，托塔天王恩愛女、哪吒太子同胞，修煉三百年的鼠老成精",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "雙股劍",
+    "magic": "架起雙股劍左遮右格、陰風四起",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "龍女",
+    "description": "頭簪金鳳翹，坐在牛魔王兩邊，參與宴會。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "龍婆",
+    "description": "坐在牛魔王兩邊，參與宴會。",
+    "gender": "female",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  },
+  {
+    "novel": "西遊記",
+    "name": "龍子",
+    "description": "應老龍之命，與龍孫一擁上前將孫大聖拿住。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "西遊記",
+    "name": "龍孫",
+    "description": "應老龍之命，與龍子一擁上前將孫大聖拿住。",
+    "gender": "unknown",
+    "category": "怪",
+    "weapon": "",
+    "magic": "",
+    "ending": "死亡"
+  },
+  {
+    "novel": "西遊記",
+    "name": "𤟹狨王",
+    "description": "七十二洞妖王之一，自稱驅神大聖，與六弟兄共賀孫悟空得勝。",
+    "gender": "male",
+    "category": "妖",
+    "weapon": "",
+    "magic": "",
+    "ending": ""
+  }
+]
