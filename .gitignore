@@ -5,3 +5,4 @@ __pycache__/
 !/outputs/demons.html
 /texts_renamed/
 /sentences.txt
+/sentence_index.csv

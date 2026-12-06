@@ -1,3 +1,4 @@
+import csv
 import random
 import re
 import unicodedata
@@ -10,8 +11,20 @@ PROJECT_ROOT = Path(__file__).resolve().parent
 INPUT_DIR = PROJECT_ROOT / "texts_renamed"
 USER_DICTIONARY = PROJECT_ROOT / "userdict.txt"
 OUTPUT_FILE = PROJECT_ROOT / "sentences.txt"
+INDEX_FILE = PROJECT_ROOT / "sentence_index.csv"
 SENTENCE_ENDINGS = re.compile(r"[。！？；]+")
 TARGET_WORDS = {"demon_female", "demon_male"}
+TARGET_PATTERN = re.compile(
+    "("
+    + "|".join(
+        re.escape(word) for word in sorted(TARGET_WORDS, key=len, reverse=True)
+    )
+    + ")"
+)
+VOLUME_NUMBER = "〇零一二三四五六七八九十百千万两0-9"
+VOLUME_HEADER = re.compile(
+    rf"^\s*(?P<volume>第[{VOLUME_NUMBER}]+卷|卷之?[{VOLUME_NUMBER}]+)\s*(?P<title>.*)\s*$"
+)
 
 
 def load_user_dictionary(dictionary_path: Path) -> list[str]:
@@ -23,13 +36,36 @@ def load_user_dictionary(dictionary_path: Path) -> list[str]:
 
 
 def convert_to_simplified(text: str, converter: OpenCC) -> str:
-    protected_tokens = re.compile(
-        "(" + "|".join(re.escape(word) for word in sorted(TARGET_WORDS, key=len, reverse=True)) + ")"
-    )
     return "".join(
         part if part in TARGET_WORDS else converter.convert(part)
-        for part in protected_tokens.split(text)
+        for part in TARGET_PATTERN.split(text)
     )
+
+
+def split_volume_sections(text: str) -> tuple[list[tuple[str, str, str]], bool]:
+    sections = []
+    current_volume = ""
+    current_title = ""
+    current_lines = []
+    has_volume_headers = False
+
+    for line in text.splitlines():
+        match = VOLUME_HEADER.match(line)
+        if match:
+            if current_lines or not sections:
+                sections.append(
+                    (current_volume, current_title, "\n".join(current_lines))
+                )
+            current_volume = match.group("volume").strip()
+            current_title = match.group("title").strip(" \t　：:、")
+            current_lines = []
+            has_volume_headers = True
+        else:
+            current_lines.append(line)
+
+    if current_lines or not sections:
+        sections.append((current_volume, current_title, "\n".join(current_lines)))
+    return sections, has_volume_headers
 
 
 def tokenize_sentence(
@@ -44,13 +80,15 @@ def tokenize_sentence(
             continue
         parts = [part] if part in user_words else tokenizer.tokenize(part)
         for token in parts:
-            if token in TARGET_WORDS:
-                cleaned = token
-            else:
-                cleaned = "".join(
-                    char for char in token
+            cleaned = (
+                token
+                if token in TARGET_WORDS
+                else "".join(
+                    char
+                    for char in token
                     if not unicodedata.category(char).startswith("P")
                 ).strip()
+            )
             if cleaned:
                 tokens.append(cleaned)
     return tokens
@@ -75,25 +113,37 @@ def segment_texts(
     tokenizer = WordNgramTokenizer()
     converter = OpenCC("t2s")
     segmented_sentences = []
+    sentence_metadata = []
 
     for text_file in text_files:
         text = text_file.read_text(encoding="utf-8-sig")
         simplified = convert_to_simplified(text, converter)
-        simplified = re.sub(r"\s+", " ", simplified)
-        for sentence in SENTENCE_ENDINGS.split(simplified):
-            tokens = tokenize_sentence(
-                sentence,
-                tokenizer,
-                user_word_set,
-                user_word_pattern,
-            )
-            if len(tokens) >= 5:
-                segmented_sentences.append(" ".join(tokens))
+        sections, _ = split_volume_sections(simplified)
 
+        for volume, title, section in sections:
+            section = re.sub(r"\s+", " ", section)
+            for sentence in SENTENCE_ENDINGS.split(section):
+                tokens = tokenize_sentence(
+                    sentence,
+                    tokenizer,
+                    user_word_set,
+                    user_word_pattern,
+                )
+                if len(tokens) >= 5:
+                    segmented_sentences.append(" ".join(tokens))
+                    sentence_metadata.append((text_file.stem, volume, title))
+
+    output_file.parent.mkdir(parents=True, exist_ok=True)
     output_file.write_text(
         "".join(f"{sentence}\n" for sentence in segmented_sentences),
         encoding="utf-8",
     )
+    index_file = output_file.with_name("sentence_index.csv")
+    with index_file.open("w", encoding="utf-8", newline="") as output:
+        writer = csv.writer(output)
+        writer.writerow(("sentence_index", "book", "卷", "title"))
+        for sentence_index, (book, volume, title) in enumerate(sentence_metadata):
+            writer.writerow((sentence_index, book, volume, title))
     return segmented_sentences
 
 
@@ -105,6 +155,7 @@ def main() -> None:
         if any(word in sentence.split() for word in TARGET_WORDS)
     ]
     print(f"Wrote {len(sentences)} sentences to {OUTPUT_FILE}")
+    print(f"Wrote sentence source index to {INDEX_FILE}")
     print(f"Random sample of target-containing sentences ({min(20, len(matching))}):")
     for sentence in random.sample(matching, min(20, len(matching))):
         print(sentence)

@@ -63,19 +63,23 @@ file with demon names and gender can be supplied instead:
 
 ### Segment texts for collocation analysis
 
-Jiayan's KenLM dependency does not currently build on Python 3.14. Since you
-already use Python 3.13 or earlier, install the dependencies in that
-environment with `python -m pip install -r requirements.txt`.
+Jiayan's KenLM dependency does not currently build on Python 3.14. Use Python
+3.13 or earlier to install the dependencies with
+`python -m pip install -r requirements.txt`.
 
-Put one token per line in `userdict.txt`; the provided dictionary keeps
-`demon_female` and `demon_male` together during tokenization.
+Put one word per line in `userdict.txt`. It includes `demon_female`,
+`demon_male`, related demon names, and titles to keep them together during
+tokenization.
 
-After creating `texts_renamed/`, run `python segment.py` in the same
-environment. It converts text to simplified Chinese while preserving those
-demon labels, segments sentences
-with Jiayan, drops punctuation and sentences shorter than five words, and
-writes `sentences.txt`. It also prints up to 20 randomly selected sentences
-containing either target label for a visual check.
+After creating `texts_renamed/`, run `python3.12 segment.py`, or run
+`python segment.py` from the Python 3.13-or-earlier environment where the
+dependencies are installed. It converts the text to simplified Chinese with
+OpenCC, splits on Chinese sentence-ending punctuation, segments with Jiayan,
+removes punctuation, drops sentences shorter than five words, and writes
+`sentences.txt`. It also writes `sentence_index.csv`, aligning every sentence
+with its source book and, when available, its volume and title. The script
+prints up to 20 randomly selected sentences containing either target label for
+a visual check.
 
 ### Find demon collocates
 
@@ -91,3 +95,8 @@ Run `python make_report.py` to combine the CSVs in `output/` into
 `output/results.html`. Use the dropdown to switch runs and click any column
 heading to sort the table. The target dropdown filters the table to female
 demons, male demons, or both.
+
+Run `python concordance.py` to generate `output/kwic.html` with selectors for
+context horizons of 10 tokens, 5 tokens, or the full sentence, and for female,
+male, or both demon targets. It includes up to 10 passages per target/collocate
+pair for each horizon and labels each passage with its source book.
