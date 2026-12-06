@@ -1,0 +1,25 @@
+section,gender,metric,count,denominator,percentage
+Ultimate fate,Both genders,Subjugated/Recruited,62,154,40.26%
+Ultimate fate,Both genders,Killed/Annihilated,69,154,44.81%
+Ultimate fate,Both genders,Escaped,8,154,5.19%
+Ultimate fate,Both genders,Other,15,154,9.74%
+Ultimate fate,Male,Subjugated/Recruited,30,54,55.56%
+Ultimate fate,Male,Killed/Annihilated,19,54,35.19%
+Ultimate fate,Male,Escaped,1,54,1.85%
+Ultimate fate,Male,Other,4,54,7.41%
+Ultimate fate,Female,Subjugated/Recruited,12,42,28.57%
+Ultimate fate,Female,Killed/Annihilated,21,42,50.00%
+Ultimate fate,Female,Escaped,3,42,7.14%
+Ultimate fate,Female,Other,6,42,14.29%
+Religious or deity status,Both genders,Has religious affiliation,62,601,10.32%
+Religious or deity status,Both genders,Has deity patron,70,601,11.65%
+Religious or deity status,Both genders,Has religious affiliation or deity patron,87,601,14.48%
+Religious or deity status,Both genders,Has neither religious affiliation nor deity patron,514,601,85.52%
+Religious or deity status,Male,Has religious affiliation,39,181,21.55%
+Religious or deity status,Male,Has deity patron,36,181,19.89%
+Religious or deity status,Male,Has religious affiliation or deity patron,52,181,28.73%
+Religious or deity status,Male,Has neither religious affiliation nor deity patron,129,181,71.27%
+Religious or deity status,Female,Has religious affiliation,4,150,2.67%
+Religious or deity status,Female,Has deity patron,5,150,3.33%
+Religious or deity status,Female,Has religious affiliation or deity patron,5,150,3.33%
+Religious or deity status,Female,Has neither religious affiliation nor deity patron,145,150,96.67%
